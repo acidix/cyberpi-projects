@@ -1,0 +1,29 @@
+//== motoren
+Definiere motoren (links) (rechts)
+Motoren M1 (links :: custom-arg) % M2 ((0) - (rechts :: custom-arg)) % :: #0FBD8C
+//== start
+wenn CyberPi startet :: hat #FFBF00
+lösche Bildschirm :: #9966FF
+zeige [A = Los!] an :: #9966FF
+warte bis <Taste [A v] gedrückt? :: #5CB1D6>
+//== -
+wiederhole fortlaufend
+//== messen
+setze [Abstand v] auf (Ultraschall Entfernung (cm) :: #2E8FD6)
+lösche Bildschirm :: #9966FF
+zeige (verbinde (Abstand) und [ cm]) an :: #9966FF
+//== fahren
+falls <(Abstand) < (15)>, dann
+  motoren (0) (0) :: custom
+  schalte alle LEDs [rot v] an :: #FF6680
+sonst
+  motoren (40) (40) :: custom
+  schalte alle LEDs [grün v] an :: #FF6680
+Ende
+//== piepen
+falls <(Abstand) < (40)>, dann
+  spiele Ton mit Frequenz (1000) Hz für (0.05) Sekunden :: #CF63CF
+  warte ((Abstand) / (100)) Sekunden
+Ende
+//== -
+Ende

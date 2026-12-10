@@ -54,10 +54,12 @@
 
 // Image that shrinks to the available width if it is wider, but never grows.
 // skala: Scratch SVGs come out at 12pt label size; 0.72 gives ~8.6pt labels in print.
-#let passend(pfad, skala: 0.72, max-breite: 100%) = layout(groesse => {
-  let natur = measure(image(pfad)).width * skala
+// The image never gets wider than the column or taller than max-hoehe.
+#let passend(pfad, skala: 0.72, max-breite: 100%, max-hoehe: 21cm) = layout(groesse => {
+  let natur = measure(image(pfad))
   let grenze = if type(max-breite) == ratio { groesse.width * max-breite } else { max-breite }
-  image(pfad, width: calc.min(natur.to-absolute(), grenze))
+  let faktor = calc.min(skala, grenze / natur.width, max-hoehe.to-absolute() / natur.height)
+  image(pfad, width: natur.width * faktor)
 })
 
 // Shows bilder/<datei> if it exists, otherwise a placeholder with the description.
@@ -169,18 +171,32 @@
   v(8pt)
 }
 
-// Same as above, but stacked (for long programs that need the full width)
-#let code-ganz(kapitel, datei, skala: 0.55) = {
+// Whole program. Side by side if it fits; stacked (Scratch on top, Python below)
+// when the Python code has long lines or many lines.
+#let code-ganz(kapitel, datei, skala: 0.55, gestapelt: auto) = {
   let svg = "/build/scratch/" + kapitel + "/" + datei + ".svg"
   let py = read("/build/code/" + kapitel + "/" + datei + ".py")
-  grid(columns: (0.85fr, 1.15fr), gutter: 10pt,
-    block(width: 100%, inset: 8pt, radius: 6pt, stroke: 0.8pt + farben.hell.darken(10%))[
-      #text(font: "Fredoka", weight: 700, size: 10pt, fill: rgb("#FF8C1A"), "Scratch") \ #passend(svg, skala: skala)
-    ],
+  let zeilen = py.split("\n")
+  let breit = calc.max(..zeilen.map(z => z.len()))
+  let stapeln = if gestapelt == auto { breit > 46 or zeilen.len() > 42 } else { gestapelt }
+  let kopf(t, farbe) = text(font: "Fredoka", weight: 700, size: 10pt, fill: farbe, t)
+  if stapeln {
+    block(width: 100%, inset: 8pt, radius: 6pt, stroke: 0.8pt + farben.hell.darken(10%), breakable: false)[
+      #kopf("Scratch", rgb("#FF8C1A")) \ #passend(svg, skala: 0.62)
+    ]
     block(width: 100%, inset: 8pt, radius: 6pt, fill: farben.code-bg)[
-      #text(font: "Fredoka", weight: 700, size: 10pt, fill: rgb("#3572A5"), "Python") \ #raw(py, lang: "python", block: true)
-    ],
-  )
+      #kopf("Python", rgb("#3572A5")) \ #v(2pt) #raw(py, lang: "python", block: true)
+    ]
+  } else {
+    grid(columns: (0.85fr, 1.15fr), gutter: 10pt,
+      block(width: 100%, inset: 8pt, radius: 6pt, stroke: 0.8pt + farben.hell.darken(10%))[
+        #kopf("Scratch", rgb("#FF8C1A")) \ #passend(svg, skala: skala)
+      ],
+      block(width: 100%, inset: 8pt, radius: 6pt, fill: farben.code-bg)[
+        #kopf("Python", rgb("#3572A5")) \ #v(2pt) #raw(py, lang: "python", block: true)
+      ],
+    )
+  }
 }
 
 // Numbered build step with an image (for the Lego chapters)
@@ -190,27 +206,60 @@
     [#body #bild(datei, beschreibung: beschreibung, hoehe: 5.5cm)])
 ]
 
+// ---------- Special chapters (intro, experts, appendix) ----------
+// teil: "vorne" (listed before the projects) or "hinten" (after them)
+#let sonderkapitel(titel: "", untertitel: "", teil: "vorne", farbe: farben.tinte) = {
+  pagebreak(weak: true, to: "odd")
+  block(width: 100%, fill: farbe, radius: 10pt, inset: 16pt)[
+    #metadata((titel: titel, untertitel: untertitel, teil: teil, farbe: farbe)) <sonder>
+    #{ set text(fill: white, size: 26pt); heading(level: 1, outlined: true, titel) }
+    #text(fill: white, size: 12pt, weight: 700, untertitel)
+  ]
+  v(8pt)
+}
+
+// Full Python listing (for the experts chapter), with a file name tab
+#let code-python(kapitel, datei, titel: none) = block(breakable: false, width: 100%)[
+  #let py = read("/code/" + kapitel + "/" + datei + ".py")
+  #block(width: 100%, inset: 10pt, radius: 6pt, fill: farben.code-bg)[
+    #text(font: "Fredoka", weight: 700, size: 10pt, fill: rgb("#3572A5"))[Python · #raw(datei + ".py")]
+    #v(2pt)
+    #raw(py, lang: "python", block: true)
+  ]
+]
+
 // ---------- Contents ("Projekte") ----------
-// Built from the metadata each projekt() call places next to its heading, grouped by level.
+// Built from the metadata placed by projekt() and sonderkapitel(), grouped by level.
 #let inhalt() = context {
+  let eintrag(loc, kreis, titel, untertitel) = {
+    let seite = counter(page).at(loc).first()
+    link(loc, block(width: 100%, inset: (y: 2.5pt),
+      grid(columns: (auto, auto, 1fr, auto), gutter: 10pt, align: horizon,
+        kreis,
+        [#text(font: "Fredoka", weight: 700, size: 13pt, titel) \
+         #v(-4pt) #text(size: 9pt, fill: farben.grau, untertitel)],
+        repeat(text(fill: farben.grau)[.#h(3pt)]),
+        text(font: "Fredoka", weight: 600, size: 13pt, str(seite)),
+      )))
+  }
+  let sonder(teil) = for k in query(<sonder>).filter(k => k.value.teil == teil) {
+    eintrag(k.location(), circle(radius: 11pt, fill: k.value.farbe), k.value.titel, k.value.untertitel)
+  }
+  sonder("vorne")
   let projekte = query(<projekt>)
   for (key, s) in stufen {
     let liste = projekte.filter(p => p.value.stufe == key)
     if liste.len() == 0 { continue }
-    v(10pt)
-    block(fill: s.farbe, radius: 6pt, inset: (x: 10pt, y: 6pt),
+    v(6pt)
+    block(fill: s.farbe, radius: 6pt, inset: (x: 10pt, y: 5pt),
       text(fill: white, font: "Fredoka", weight: 700, size: 12pt, "Stufe " + key + " · " + s.name))
     for p in liste {
-      let seite = counter(page).at(p.location()).first()
-      link(p.location(), block(width: 100%, inset: (y: 5pt),
-        grid(columns: (auto, auto, 1fr, auto), gutter: 10pt, align: horizon,
-          circle(radius: 13pt, fill: white, stroke: 2pt + s.farbe,
-            align(center + horizon, text(font: "Fredoka", weight: 700, size: 13pt, str(p.value.nr)))),
-          [#text(font: "Fredoka", weight: 700, size: 15pt, p.value.titel) \
-           #text(size: 10pt, fill: farben.grau, p.value.untertitel)],
-          repeat(text(fill: farben.grau)[.#h(3pt)]),
-          text(font: "Fredoka", weight: 600, size: 13pt, str(seite)),
-        )))
+      eintrag(p.location(),
+        circle(radius: 11pt, fill: white, stroke: 2pt + s.farbe,
+          align(center + horizon, text(font: "Fredoka", weight: 700, size: 11pt, str(p.value.nr)))),
+        p.value.titel, p.value.untertitel)
     }
   }
+  v(10pt)
+  sonder("hinten")
 }

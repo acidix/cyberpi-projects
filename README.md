@@ -40,6 +40,17 @@ CyberPi blocks are custom blocks with a color: `zeige [Hallo] an :: #9966FF`.
 
 ## Before printing
 
-- [ ] Test every program on the CyberPi (Scratch and Python)
-- [ ] Check the German CyberPi block labels in mBlock (language: Deutsch) and fix them in `code/*.sb`
-- [ ] Replace all "Bild folgt" placeholders
+Every program must run on the real CyberPi before the book goes to print. Specifically:
+
+- [ ] **German Scratch labels of the CyberPi blocks** (`zeige [ ] an`, `nach links geneigt?`, `Motoren M1 … M2 …`,
+      `Ultraschall Entfernung (cm)`, `Linie unter Sensor [L1]?` …) are guesses. Compare with mBlock (language: Deutsch)
+      and fix them in `code/*.sb`. Standard Scratch blocks (`falls`, `wiederhole`, `setze`, `Stoppuhr` …) are correct.
+- [ ] **Python names** are checked against Makeblock's `makeblock` package (live mode), not yet on the device:
+      `cyberpi.is_tiltleft()`, `cyberpi.is_shake()`, `cyberpi.controller.is_press("a"|"b"|"up"|…)`,
+      `cyberpi.get_loudness()`, `cyberpi.timer.get()/reset()`, `cyberpi.led.on(r, g, b, id)`, `cyberpi.led.play("rainbow")`,
+      `cyberpi.audio.play_tone(hz, s)`, `cyberpi.pocket.motor_drive(l, r)`, `cyberpi.pocket.servo_set(angle, port)`,
+      `cyberpi.ultrasonic2.get(1)`, `cyberpi.quad_rgb_sensor.is_line(ch)`, `….get_offset_track(1)`.
+- [ ] **Not confirmed at all:** servo port name `"s1"`, line sensor channel names `"L1"`/`"R1"`,
+      `display.show_label(text, 32, 0, 0)` with numeric coordinates, umlauts on the CyberPi screen.
+- [ ] Motor direction: `motoren()` reverses the right motor; flip if the Lego build differs.
+- [ ] Replace all "Bild folgt" placeholders (see `bilder/PROMPTS.md`).

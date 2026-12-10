@@ -1,0 +1,48 @@
+//== start
+wenn CyberPi startet :: hat #FFBF00
+setze [Punkte A v] auf (0)
+setze [Punkte B v] auf (0)
+//== -
+wiederhole bis <<(Punkte A) = (5)> oder <(Punkte B) = (5)>>
+//== achtung
+lösche Bildschirm :: #9966FF
+zeige [Achtung ...] an :: #9966FF
+schalte alle LEDs [rot v] an :: #FF6680
+setze [Wartezeit v] auf (Zufallszahl von (2) bis (5))
+setze Stoppuhr zurück
+warte bis <<(Stoppuhr) > (Wartezeit)> oder <<Taste [A v] gedrückt? :: #5CB1D6> oder <Taste [B v] gedrückt? :: #5CB1D6>>>
+//== auswertung
+lösche Bildschirm :: #9966FF
+falls <(Stoppuhr) < (Wartezeit)>, dann
+  falls <Taste [A v] gedrückt? :: #5CB1D6>, dann
+    zeige [Foul von A!] an :: #9966FF
+    ändere [Punkte B v] um (1)
+  sonst
+    zeige [Foul von B!] an :: #9966FF
+    ändere [Punkte A v] um (1)
+  Ende
+  spiele Ton mit Frequenz (150) Hz für (0.5) Sekunden :: #CF63CF
+sonst
+  schalte alle LEDs [grün v] an :: #FF6680
+  zeige [JETZT!] groß an :: #9966FF
+  warte bis <<Taste [A v] gedrückt? :: #5CB1D6> oder <Taste [B v] gedrückt? :: #5CB1D6>>
+  lösche Bildschirm :: #9966FF
+  falls <Taste [A v] gedrückt? :: #5CB1D6>, dann
+    zeige [A ist schneller!] an :: #9966FF
+    ändere [Punkte A v] um (1)
+  sonst
+    zeige [B ist schneller!] an :: #9966FF
+    ändere [Punkte B v] um (1)
+  Ende
+Ende
+//== -
+warte (2) Sekunden
+Ende
+//== sieger
+lösche Bildschirm :: #9966FF
+falls <(Punkte A) = (5)>, dann
+  zeige [A gewinnt das Spiel!] an :: #9966FF
+sonst
+  zeige [B gewinnt das Spiel!] an :: #9966FF
+Ende
+spiele LED-Animation [Regenbogen v] :: #FF6680

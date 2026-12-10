@@ -37,4 +37,16 @@
   #inhalt()
 ]
 
+#include "kapitel/00-einleitung.typ"
+#include "kapitel/01-stimmung.typ"
+#include "kapitel/02-wuerfel.typ"
+#include "kapitel/03-fan-o-meter.typ"
+#include "kapitel/04-reaktion.typ"
 #include "kapitel/05-elfmeterschiessen.typ"
+#include "kapitel/06-fahrschule.typ"
+#include "kapitel/07-abstands-auto.typ"
+#include "kapitel/08-robo-tor.typ"
+#include "kapitel/09-robo-elfmeter.typ"
+#include "kapitel/10-linien-renner.typ"
+#include "kapitel/11-profis.typ"
+#include "kapitel/12-anhang.typ"

@@ -1,0 +1,34 @@
+//== start
+wenn CyberPi startet :: hat #FFBF00
+setze [Rekord v] auf (0)
+//== -
+wiederhole fortlaufend
+//== messen
+setze [Laut v] auf (Lautstärke :: #5CB1D6)
+lösche Bildschirm :: #9966FF
+zeige (verbinde [Laut: ] und (Laut)) an :: #9966FF
+zeige (verbinde [Rekord: ] und (Rekord)) an :: #9966FF
+//== rekord
+falls <(Laut) > (Rekord)>, dann
+  setze [Rekord v] auf (Laut)
+Ende
+//== balken
+schalte alle LEDs aus :: #FF6680
+falls <(Laut) > (10)>, dann
+  schalte LED (1) [grün v] an :: #FF6680
+Ende
+falls <(Laut) > (30)>, dann
+  schalte LED (2) [grün v] an :: #FF6680
+Ende
+falls <(Laut) > (50)>, dann
+  schalte LED (3) [gelb v] an :: #FF6680
+Ende
+falls <(Laut) > (70)>, dann
+  schalte LED (4) [orange v] an :: #FF6680
+Ende
+falls <(Laut) > (90)>, dann
+  schalte LED (5) [rot v] an :: #FF6680
+Ende
+warte (0.1) Sekunden
+//== -
+Ende

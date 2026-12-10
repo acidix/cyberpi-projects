@@ -1,0 +1,39 @@
+//== start
+wenn CyberPi startet :: hat #FFBF00
+lösche Bildschirm :: #9966FF
+zeige [Wie geht's dir?] an :: #9966FF
+//== -
+wiederhole fortlaufend
+//== froh
+falls <Joystick [hoch v] gedrückt? :: #5CB1D6>, dann
+  lösche Bildschirm :: #9966FF
+  zeige [:-)] groß an :: #9966FF
+  schalte alle LEDs [grün v] an :: #FF6680
+  spiele Ton mit Frequenz (523) Hz für (0.15) Sekunden :: #CF63CF
+  spiele Ton mit Frequenz (659) Hz für (0.15) Sekunden :: #CF63CF
+  spiele Ton mit Frequenz (784) Hz für (0.3) Sekunden :: #CF63CF
+Ende
+//== traurig
+falls <Joystick [runter v] gedrückt? :: #5CB1D6>, dann
+  lösche Bildschirm :: #9966FF
+  zeige [:-(] groß an :: #9966FF
+  schalte alle LEDs [blau v] an :: #FF6680
+  spiele Ton mit Frequenz (392) Hz für (0.3) Sekunden :: #CF63CF
+  spiele Ton mit Frequenz (330) Hz für (0.6) Sekunden :: #CF63CF
+Ende
+//== wuetend
+falls <Joystick [links v] gedrückt? :: #5CB1D6>, dann
+  lösche Bildschirm :: #9966FF
+  zeige [>:-(] groß an :: #9966FF
+  schalte alle LEDs [rot v] an :: #FF6680
+  spiele Ton mit Frequenz (150) Hz für (0.6) Sekunden :: #CF63CF
+Ende
+//== muede
+falls <Joystick [rechts v] gedrückt? :: #5CB1D6>, dann
+  lösche Bildschirm :: #9966FF
+  zeige [-_- Zzz] groß an :: #9966FF
+  schalte alle LEDs [lila v] an :: #FF6680
+  spiele Ton mit Frequenz (262) Hz für (0.8) Sekunden :: #CF63CF
+Ende
+//== -
+Ende

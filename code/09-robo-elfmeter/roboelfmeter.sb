@@ -1,0 +1,30 @@
+//== motoren
+Definiere motoren (links) (rechts)
+Motoren M1 (links :: custom-arg) % M2 ((0) - (rechts :: custom-arg)) % :: #0FBD8C
+//== start
+wenn CyberPi startet :: hat #FFBF00
+setze [Fahrzeit v] auf (10)
+setze Servo [S1 v] auf (0) Grad :: #0FBD8C
+//== -
+wiederhole fortlaufend
+//== einstellen
+lösche Bildschirm :: #9966FF
+zeige (verbinde [Fahrzeit: ] und (Fahrzeit)) an :: #9966FF
+falls <Joystick [hoch v] gedrückt? :: #5CB1D6>, dann
+  ändere [Fahrzeit v] um (1)
+Ende
+falls <Joystick [runter v] gedrückt? :: #5CB1D6>, dann
+  ändere [Fahrzeit v] um (-1)
+Ende
+//== schuss
+falls <Taste [A v] gedrückt? :: #5CB1D6>, dann
+  motoren (60) (60) :: custom
+  warte ((Fahrzeit) / (10)) Sekunden
+  motoren (0) (0) :: custom
+  setze Servo [S1 v] auf (120) Grad :: #0FBD8C
+  warte (0.3) Sekunden
+  setze Servo [S1 v] auf (0) Grad :: #0FBD8C
+Ende
+//== -
+warte (0.2) Sekunden
+Ende

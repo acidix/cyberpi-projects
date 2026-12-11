@@ -1,0 +1,121 @@
+## Audio
+spiele [hi] bis fertig
+spiele [hi]
+Aufnahme starten
+Aufnahme beenden
+spiele Aufnahme bis fertig
+Aufnahme wiedergeben
+spiele Note [60] für [0.25] Takte
+spiele [Snare] für [0.25] Schläge
+erhöhe Audiogeschwindigkeit um [10] %
+setze Audiogeschwindigkeit auf [100] %
+Audio-Geschwindigkeit
+erhöhe Lautstärke um [10] %
+setze Lautstärke auf [30] %
+Lautstärke (%)
+spiele Ton mit [700] Hz für [1] s
+spiele Ton mit [700] Hz
+stoppe alle Klänge
+## LED
+spiele LED-Animation [regenbogen] ganz
+zeige
+verschiebe Lichteffekt [1] nach rechts
+LED [alle] zeigt für [1] Sekunden an
+LED [alle] zeigt
+LED [alle] zeigt R [255] G [0] B [0] für [1] Sekunden
+LED [alle] zeigt R [255] G [0] B [0]
+erhöhe LED-Helligkeit um [10] %
+setze LED-Helligkeit auf [30] %
+LED-Helligkeit (%)
+LED ausschalten [alle]
+## Anzeige
+schreibe [makeblock] und neue Zeile
+schreibe [makeblock]
+setze die Schriftgröße auf [klein]
+zeige Beschriftung [1] [makeblock] an [mittig] durch [klein] pixel
+zeige Beschriftung [1] [makeblock] an x: [0] y [0] durch [klein] pixel
+Liniendiagramm, Daten hinzufügen [50]
+Liniendiagramm, Abstand auf [5] Pixel setzen
+Balkendiagramm, Daten hinzufügen [50]
+Tabelle, Eingabe [excel_content] bei Zeile [1] , Spalte [1]
+setze Pinselfarbe
+setze die Pinselfarbe auf R [255] G [255] B [255]
+Anzeige drehen nach [kopfüber (-90°)]
+Bildschirminhalt löschen
+## Bewegungserkennung
+steuere [Panda] durch CyberPi mit [geringer(0.2)] Empfindlichkeit
+[Nach vorne gekippt] ?
+[wave up] erkannt?
+Schüttelstärke
+Schwenkrichtung (°)
+Schwenk-Geschwindigkeit
+Winkel (°) [Nach vorne gekippt]
+Gyrosensor [x] Beschleunigung (m/s²)
+Winkelgeschwindigkeit um [x] Achse(°/s)
+Drehwinkel [x] Achse in Grad(°)
+Drehwinkel um [alle] Achse zurücksetzen
+Gierwinkel zurücksetzen
+## Sensing
+joystick [mittig gedrückt] ?
+Joystick [mittig gedrückt] Zähler
+Zähler von Joystick [mittig gedrückt] zurücksetzen
+Taste [A] gedrückt?
+Taste [A] Zähler
+Zähler von [A] zurücksetzen
+Lautstärke
+Intensität des Umgebungslichts
+Stoppuhr
+Stoppuhr zurücksetzen
+Hostname
+[Batteriezustand (%)]
+Wettbewerb in [automatic stage]
+## Ereignisse
+wenn CyberPi gestartet wird
+wenn Joystick [ziehen ↑]
+wenn Taste [A] gedrückt
+wenn CyberPi [Nach links gekippt]
+wenn [nach links bewegen] erkannt
+wenn [Licht] Wert [>] [50]
+wenn geklickt wird
+wenn [Leertaste] Taste gedrückt wird
+wenn ich [message] empfange
+sende [message] an alle
+sende [message] an alle und warte
+## Steuerung
+CyberPi neu starten
+füge Code [cyberpi.console.print("hello world")] ein
+warte [1] Sekunde(n)
+wenn , dann
+wenn , dann sonst
+während wiederholen
+wiederhole bis
+wiederhole fortlaufend
+zählen Sie mit [i] von [0] bis [4] von Schritt [1] wiederholen
+wiederhole [10]
+pausieren
+fortfahren
+warte bis
+stopp [alle / alles]
+## Operatoren
+read in [integer]
++
+-
+*
+/
+zufällige Zahl zwischen [1] und [10]
+> [50]
+< [50]
+= [50]
+und
+oder
+nicht
+verbinde [Banane] mit [Apfel]
+Zeichen [1] von [Apfel]
+Länge von [Apfel]
+[Apfel] enthält [ein] ?
+mod
+runde
+[Betrag] von
+## Variablen
+Neue Variable
+Neue Liste

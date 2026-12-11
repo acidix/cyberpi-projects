@@ -1,48 +1,48 @@
 //== start
-wenn CyberPi startet :: hat #FFBF00
+wenn CyberPi gestartet wird :: hat #FFBF00
 setze [Punkte A v] auf (0)
 setze [Punkte B v] auf (0)
 //== -
 wiederhole bis <<(Punkte A) = (5)> oder <(Punkte B) = (5)>>
 //== achtung
-lösche Bildschirm :: #9966FF
-zeige [Achtung ...] an :: #9966FF
-schalte alle LEDs [rot v] an :: #FF6680
-setze [Wartezeit v] auf (Zufallszahl von (2) bis (5))
-setze Stoppuhr zurück
-warte bis <<(Stoppuhr) > (Wartezeit)> oder <<Taste [A v] gedrückt? :: #5CB1D6> oder <Taste [B v] gedrückt? :: #5CB1D6>>>
+Bildschirminhalt löschen :: #6739B6
+schreibe [Achtung ...] und neue Zeile :: #6739B6
+LED [alle v] zeigt [#ff0000] :: #9300D8
+setze [Wartezeit v] auf (zufällige Zahl zwischen (2) und (5))
+Stoppuhr zurücksetzen :: #FF6F00
+warte bis <<(Stoppuhr :: #FF6F00) > (Wartezeit)> oder <<Taste [A v] gedrückt? :: #FF6F00> oder <Taste [B v] gedrückt? :: #FF6F00>>>
 //== auswertung
-lösche Bildschirm :: #9966FF
-falls <(Stoppuhr) < (Wartezeit)>, dann
-  falls <Taste [A v] gedrückt? :: #5CB1D6>, dann
-    zeige [Foul von A!] an :: #9966FF
+Bildschirminhalt löschen :: #6739B6
+wenn <(Stoppuhr :: #FF6F00) < (Wartezeit)>, dann
+  wenn <Taste [A v] gedrückt? :: #FF6F00>, dann
+    schreibe [Foul von A!] und neue Zeile :: #6739B6
     ändere [Punkte B v] um (1)
   sonst
-    zeige [Foul von B!] an :: #9966FF
+    schreibe [Foul von B!] und neue Zeile :: #6739B6
     ändere [Punkte A v] um (1)
   Ende
-  spiele Ton mit Frequenz (150) Hz für (0.5) Sekunden :: #CF63CF
+  spiele Ton mit (150) Hz für (0.5) s :: #AB47BC
 sonst
-  schalte alle LEDs [grün v] an :: #FF6680
-  zeige [JETZT!] groß an :: #9966FF
-  warte bis <<Taste [A v] gedrückt? :: #5CB1D6> oder <Taste [B v] gedrückt? :: #5CB1D6>>
-  lösche Bildschirm :: #9966FF
-  falls <Taste [A v] gedrückt? :: #5CB1D6>, dann
-    zeige [A ist schneller!] an :: #9966FF
+  LED [alle v] zeigt [#00ff00] :: #9300D8
+  zeige Beschriftung [1 v] [JETZT!] an [mittig v] durch [groß v] pixel :: #6739B6
+  warte bis <<Taste [A v] gedrückt? :: #FF6F00> oder <Taste [B v] gedrückt? :: #FF6F00>>
+  Bildschirminhalt löschen :: #6739B6
+  wenn <Taste [A v] gedrückt? :: #FF6F00>, dann
+    schreibe [A ist schneller!] und neue Zeile :: #6739B6
     ändere [Punkte A v] um (1)
   sonst
-    zeige [B ist schneller!] an :: #9966FF
+    schreibe [B ist schneller!] und neue Zeile :: #6739B6
     ändere [Punkte B v] um (1)
   Ende
 Ende
 //== -
-warte (2) Sekunden
+warte (2) Sekunde\(n\)
 Ende
 //== sieger
-lösche Bildschirm :: #9966FF
-falls <(Punkte A) = (5)>, dann
-  zeige [A gewinnt das Spiel!] an :: #9966FF
+Bildschirminhalt löschen :: #6739B6
+wenn <(Punkte A) = (5)>, dann
+  schreibe [A gewinnt das Spiel!] und neue Zeile :: #6739B6
 sonst
-  zeige [B gewinnt das Spiel!] an :: #9966FF
+  schreibe [B gewinnt das Spiel!] und neue Zeile :: #6739B6
 Ende
-spiele LED-Animation [Regenbogen v] :: #FF6680
+spiele LED-Animation [regenbogen v] ganz :: #9300D8

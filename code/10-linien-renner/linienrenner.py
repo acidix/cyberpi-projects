@@ -4,7 +4,7 @@ import cyberpi
 def motoren(links, rechts):
     cyberpi.pocket.motor_drive(links, -rechts)
 #== start
-cyberpi.display.clear()
+cyberpi.console.clear()
 cyberpi.console.println("A = Start")
 while not cyberpi.controller.is_press("a"):
     pass

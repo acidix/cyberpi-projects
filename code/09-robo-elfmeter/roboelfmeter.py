@@ -10,7 +10,7 @@ cyberpi.pocket.servo_set(0, "s1")
 #== -
 while True:
     #== einstellen
-    cyberpi.display.clear()
+    cyberpi.console.clear()
     cyberpi.console.println("Fahrzeit: " + str(fahrzeit))
     if cyberpi.controller.is_press("up"):
         fahrzeit = fahrzeit + 1

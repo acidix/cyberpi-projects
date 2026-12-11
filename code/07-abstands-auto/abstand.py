@@ -5,7 +5,7 @@ import time
 def motoren(links, rechts):
     cyberpi.pocket.motor_drive(links, -rechts)
 #== start
-cyberpi.display.clear()
+cyberpi.console.clear()
 cyberpi.console.println("A = Los!")
 while not cyberpi.controller.is_press("a"):
     pass
@@ -13,7 +13,7 @@ while not cyberpi.controller.is_press("a"):
 while True:
     #== messen
     abstand = cyberpi.ultrasonic2.get(1)
-    cyberpi.display.clear()
+    cyberpi.console.clear()
     cyberpi.console.println(str(round(abstand)) + " cm")
     #== fahren
     if abstand < 15:

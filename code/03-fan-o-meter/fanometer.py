@@ -6,8 +6,8 @@ rekord = 0
 #== -
 while True:
     #== messen
-    laut = cyberpi.get_loudness()
-    cyberpi.display.clear()
+    laut = cyberpi.get_loudness("maximum")
+    cyberpi.console.clear()
     cyberpi.console.println("Laut: " + str(laut))
     cyberpi.console.println("Rekord: " + str(rekord))
     #== rekord

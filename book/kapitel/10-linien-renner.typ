@@ -82,7 +82,7 @@
 ]
 
 #kasten(art: "profi", titel: "Python-Ecke")[
-  Das verschachtelte „falls … sonst falls …“ schreibt sich in Python mit `elif` viel kürzer. Und alles hinter einem `#` ist ein *Kommentar*: Der CyberPi ignoriert es, aber Menschen verstehen das Programm dadurch besser.
+  Das verschachtelte „wenn … sonst wenn …“ schreibt sich in Python mit `elif` viel kürzer. Und alles hinter einem `#` ist ein *Kommentar*: Der CyberPi ignoriert es, aber Menschen verstehen das Programm dadurch besser.
 ]
 
 #pagebreak(weak: true)

@@ -1,39 +1,39 @@
 //== start
-wenn CyberPi startet :: hat #FFBF00
-lösche Bildschirm :: #9966FF
-zeige [Wie geht's dir?] an :: #9966FF
+wenn CyberPi gestartet wird :: hat #FFBF00
+Bildschirminhalt löschen :: #6739B6
+schreibe [Wie geht's dir?] und neue Zeile :: #6739B6
 //== -
 wiederhole fortlaufend
 //== froh
-falls <Joystick [hoch v] gedrückt? :: #5CB1D6>, dann
-  lösche Bildschirm :: #9966FF
-  zeige [:-)] groß an :: #9966FF
-  schalte alle LEDs [grün v] an :: #FF6680
-  spiele Ton mit Frequenz (523) Hz für (0.15) Sekunden :: #CF63CF
-  spiele Ton mit Frequenz (659) Hz für (0.15) Sekunden :: #CF63CF
-  spiele Ton mit Frequenz (784) Hz für (0.3) Sekunden :: #CF63CF
+wenn <joystick [ziehen ↑ v] ? :: #FF6F00>, dann
+  Bildschirminhalt löschen :: #6739B6
+  zeige Beschriftung [1 v] [:-)] an [mittig v] durch [groß v] pixel :: #6739B6
+  LED [alle v] zeigt [#00ff00] :: #9300D8
+  spiele Ton mit (523) Hz für (0.15) s :: #AB47BC
+  spiele Ton mit (659) Hz für (0.15) s :: #AB47BC
+  spiele Ton mit (784) Hz für (0.3) s :: #AB47BC
 Ende
 //== traurig
-falls <Joystick [runter v] gedrückt? :: #5CB1D6>, dann
-  lösche Bildschirm :: #9966FF
-  zeige [:-(] groß an :: #9966FF
-  schalte alle LEDs [blau v] an :: #FF6680
-  spiele Ton mit Frequenz (392) Hz für (0.3) Sekunden :: #CF63CF
-  spiele Ton mit Frequenz (330) Hz für (0.6) Sekunden :: #CF63CF
+wenn <joystick [ziehen↓ v] ? :: #FF6F00>, dann
+  Bildschirminhalt löschen :: #6739B6
+  zeige Beschriftung [1 v] [:-(] an [mittig v] durch [groß v] pixel :: #6739B6
+  LED [alle v] zeigt [#0000ff] :: #9300D8
+  spiele Ton mit (392) Hz für (0.3) s :: #AB47BC
+  spiele Ton mit (330) Hz für (0.6) s :: #AB47BC
 Ende
 //== wuetend
-falls <Joystick [links v] gedrückt? :: #5CB1D6>, dann
-  lösche Bildschirm :: #9966FF
-  zeige [>:-(] groß an :: #9966FF
-  schalte alle LEDs [rot v] an :: #FF6680
-  spiele Ton mit Frequenz (150) Hz für (0.6) Sekunden :: #CF63CF
+wenn <joystick [ziehen← v] ? :: #FF6F00>, dann
+  Bildschirminhalt löschen :: #6739B6
+  zeige Beschriftung [1 v] [>:-(] an [mittig v] durch [groß v] pixel :: #6739B6
+  LED [alle v] zeigt [#ff0000] :: #9300D8
+  spiele Ton mit (150) Hz für (0.6) s :: #AB47BC
 Ende
 //== muede
-falls <Joystick [rechts v] gedrückt? :: #5CB1D6>, dann
-  lösche Bildschirm :: #9966FF
-  zeige [-_- Zzz] groß an :: #9966FF
-  schalte alle LEDs [lila v] an :: #FF6680
-  spiele Ton mit Frequenz (262) Hz für (0.8) Sekunden :: #CF63CF
+wenn <joystick [ziehen→ v] ? :: #FF6F00>, dann
+  Bildschirminhalt löschen :: #6739B6
+  zeige Beschriftung [1 v] [-_- Zzz] an [mittig v] durch [groß v] pixel :: #6739B6
+  LED [alle v] zeigt [#8000ff] :: #9300D8
+  spiele Ton mit (262) Hz für (0.8) s :: #AB47BC
 Ende
 //== -
 Ende

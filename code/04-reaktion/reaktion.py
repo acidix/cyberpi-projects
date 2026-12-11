@@ -8,7 +8,7 @@ punkte_b = 0
 #== -
 while not (punkte_a == 5 or punkte_b == 5):
     #== achtung
-    cyberpi.display.clear()
+    cyberpi.console.clear()
     cyberpi.console.println("Achtung ...")
     cyberpi.led.on(255, 0, 0)
     wartezeit = random.randint(2, 5)
@@ -18,7 +18,7 @@ while not (punkte_a == 5 or punkte_b == 5):
                or cyberpi.controller.is_press("b")):
         pass
     #== auswertung
-    cyberpi.display.clear()
+    cyberpi.console.clear()
     if cyberpi.timer.get() < wartezeit:
         if cyberpi.controller.is_press("a"):
             cyberpi.console.println("Foul von A!")
@@ -29,11 +29,11 @@ while not (punkte_a == 5 or punkte_b == 5):
         cyberpi.audio.play_tone(150, 0.5)
     else:
         cyberpi.led.on(0, 255, 0)
-        cyberpi.display.show_label("JETZT!", 32, 0, 0)
+        cyberpi.display.show_label("JETZT!", 24, "center", index=0)
         while not (cyberpi.controller.is_press("a")
                    or cyberpi.controller.is_press("b")):
             pass
-        cyberpi.display.clear()
+        cyberpi.console.clear()
         if cyberpi.controller.is_press("a"):
             cyberpi.console.println("A ist schneller!")
             punkte_a = punkte_a + 1
@@ -43,7 +43,7 @@ while not (punkte_a == 5 or punkte_b == 5):
     #== -
     time.sleep(2)
 #== sieger
-cyberpi.display.clear()
+cyberpi.console.clear()
 if punkte_a == 5:
     cyberpi.console.println("A gewinnt das Spiel!")
 else:

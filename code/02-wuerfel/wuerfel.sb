@@ -1,26 +1,26 @@
 //== start
-wenn CyberPi startet :: hat #FFBF00
-lösche Bildschirm :: #9966FF
-zeige [Schuettel mich!] an :: #9966FF
+wenn CyberPi gestartet wird :: hat #FFBF00
+Bildschirminhalt löschen :: #6739B6
+schreibe [Schuettel mich!] und neue Zeile :: #6739B6
 //== -
 wiederhole fortlaufend
 //== warten
-warte bis <geschüttelt? :: #5CB1D6>
+warte bis <(Schüttelstärke :: #FF6F00) > (50)>
 //== rollen
-wiederhole (8) mal
-  lösche Bildschirm :: #9966FF
-  zeige (Zufallszahl von (1) bis (6)) groß an :: #9966FF
-  spiele Ton mit Frequenz (800) Hz für (0.05) Sekunden :: #CF63CF
-  warte (0.05) Sekunden
+wiederhole (8)
+  Bildschirminhalt löschen :: #6739B6
+  zeige Beschriftung [1 v] (zufällige Zahl zwischen (1) und (6)) an [mittig v] durch [groß v] pixel :: #6739B6
+  spiele Ton mit (800) Hz für (0.05) s :: #AB47BC
+  warte (0.05) Sekunde\(n\)
 Ende
 //== ergebnis
-setze [Wurf v] auf (Zufallszahl von (1) bis (6))
-lösche Bildschirm :: #9966FF
-zeige (Wurf) groß an :: #9966FF
-falls <(Wurf) = (6)>, dann
-  spiele LED-Animation [Regenbogen v] :: #FF6680
-  spiele Ton mit Frequenz (523) Hz für (0.15) Sekunden :: #CF63CF
-  spiele Ton mit Frequenz (784) Hz für (0.4) Sekunden :: #CF63CF
+setze [Wurf v] auf (zufällige Zahl zwischen (1) und (6))
+Bildschirminhalt löschen :: #6739B6
+zeige Beschriftung [1 v] (Wurf) an [mittig v] durch [groß v] pixel :: #6739B6
+wenn <(Wurf) = (6)>, dann
+  spiele LED-Animation [regenbogen v] ganz :: #9300D8
+  spiele Ton mit (523) Hz für (0.15) s :: #AB47BC
+  spiele Ton mit (784) Hz für (0.4) s :: #AB47BC
 Ende
 //== -
 Ende

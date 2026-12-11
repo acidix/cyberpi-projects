@@ -2,16 +2,16 @@
 Definiere motoren (links) (rechts)
 Motoren M1 (links :: custom-arg) % M2 ((0) - (rechts :: custom-arg)) % :: #0FBD8C
 //== start
-wenn CyberPi startet :: hat #FFBF00
-lösche Bildschirm :: #9966FF
-zeige [A = Los!] an :: #9966FF
-warte bis <Taste [A v] gedrückt? :: #5CB1D6>
+wenn CyberPi gestartet wird :: hat #FFBF00
+Bildschirminhalt löschen :: #6739B6
+schreibe [A = Los!] und neue Zeile :: #6739B6
+warte bis <Taste [A v] gedrückt? :: #FF6F00>
 //== route
 motoren (50) (50) :: custom
-warte (2) Sekunden
+warte (2) Sekunde\(n\)
 motoren (50) (-50) :: custom
-warte (0.8) Sekunden
+warte (0.8) Sekunde\(n\)
 motoren (50) (50) :: custom
-warte (1) Sekunden
+warte (1) Sekunde\(n\)
 motoren (0) (0) :: custom
-spiele Ton mit Frequenz (784) Hz für (0.3) Sekunden :: #CF63CF
+spiele Ton mit (784) Hz für (0.3) s :: #AB47BC

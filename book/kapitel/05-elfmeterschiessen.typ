@@ -60,13 +60,13 @@ Links siehst du immer das Scratch-Programm, rechts dasselbe in *Python*. Baue zu
 ]
 
 #kasten(art: "profi", titel: "Python-Ecke")[
-  Scratch sagt *„falls … sonst“*, Python sagt `if` … `else`. Und das verschachtelte „sonst falls“ heißt in Python einfach `elif`. Das ist kürzer!
+  Scratch sagt *„wenn … dann … sonst“*, Python sagt `if` … `else`. Und das verschachtelte „sonst wenn“ heißt in Python einfach `elif`. Das ist kürzer!
 
   Wichtig in Python: Alles, was *eingerückt* ist (also weiter rechts steht), gehört zu der Zeile darüber, genau wie die Blöcke in der Scratch-Klammer.
 ]
 
 #code-paar(k, "elfmeter", teil: "torwart", nummer: 3, titel: "Der Robo-Torwart springt")[
-  Jetzt würfelt der Torwart: eine Zufallszahl von 1 bis 3. Niemand weiß vorher, wohin er springt, nicht mal der CyberPi selbst!
+  Jetzt würfelt der Torwart: eine zufällige Zahl zwischen 1 und 3. Niemand weiß vorher, wohin er springt, nicht mal der CyberPi selbst!
 ]
 
 #code-paar(k, "elfmeter", teil: "entscheidung", nummer: 4, titel: "Tor oder gehalten?")[
@@ -80,7 +80,7 @@ Links siehst du immer das Scratch-Programm, rechts dasselbe in *Python*. Baue zu
 #pagebreak(weak: true)
 == Das ganze Programm
 
-Die Schritte 2 bis 4 stehen in einer *Schleife*: „wiederhole 5-mal“ (in Python: `for schuss in range(5)`). So bekommst du fünf Schüsse, ohne alles fünfmal hinzuschreiben.
+Die Schritte 2 bis 4 stehen in einer *Schleife*: „wiederhole 5“ (in Python: `for schuss in range(5)`). So bekommst du fünf Schüsse, ohne alles fünfmal hinzuschreiben.
 
 #code-ganz(k, "elfmeter")
 

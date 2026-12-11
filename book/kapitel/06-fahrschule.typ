@@ -44,7 +44,7 @@
 #code-paar(k, "fahrschule", teil: "motoren", nummer: 1, titel: "Dein eigener Block")[
   Weil die Motoren spiegelverkehrt eingebaut sind, muss sich der rechte Motor andersherum drehen, damit beide Räder nach vorne rollen. Damit du nicht jedes Mal daran denken musst, baust du dir einen *eigenen Block*: `motoren (links) (rechts)`. Er dreht das Vorzeichen für den rechten Motor automatisch um.
 
-  In Scratch findest du das unter *Meine Blöcke → Neuen Block erstellen*.
+  In Scratch findest du das unter *Meine Blöcke → Block erstellen*.
 ]
 
 #kasten(art: "profi", titel: "Python-Ecke")[
@@ -77,7 +77,7 @@
 
 #kasten(art: "probier")[
   + *Slalom:* Stell drei Becher in eine Reihe und programmiere einen Slalom drumherum.
-  + *Quadrat:* Fahre ein Quadrat und komm genau dort an, wo du gestartet bist. Tipp: „wiederhole 4-mal“.
+  + *Quadrat:* Fahre ein Quadrat und komm genau dort an, wo du gestartet bist. Tipp: „wiederhole 4“.
   + *Einparken:* Baue eine Lego-Garage. Kannst du rückwärts einparken?
   + *Tanz:* Programmiere einen Roboter-Tanz mit Musik und Licht.
 ]

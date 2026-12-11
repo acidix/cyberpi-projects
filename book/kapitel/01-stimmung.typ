@@ -45,7 +45,7 @@
 ]
 
 #code-paar(k, "stimmung", teil: "froh", nummer: 2, titel: "Gute Laune")[
-  *Falls* der Joystick nach oben gedrückt wird, zeigt der CyberPi ein lachendes Gesicht, schaltet die LEDs grün und spielt drei Töne, die nach oben klettern. Das klingt fröhlich!
+  *Wenn* der Joystick nach oben gedrückt wird, zeigt der CyberPi ein lachendes Gesicht, schaltet die LEDs grün und spielt drei Töne, die nach oben klettern. Das klingt fröhlich!
 ]
 
 #kasten(art: "idee", titel: "Töne und Hertz")[

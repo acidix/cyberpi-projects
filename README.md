@@ -40,17 +40,23 @@ CyberPi blocks are custom blocks with a color: `zeige [Hallo] an :: #9966FF`.
 
 ## Before printing
 
-Every program must run on the real CyberPi before the book goes to print. Specifically:
+Every program must run on the real CyberPi before the book goes to print.
 
-- [ ] **German Scratch labels of the CyberPi blocks** (`zeige [ ] an`, `nach links geneigt?`, `Motoren M1 … M2 …`,
-      `Ultraschall Entfernung (cm)`, `Linie unter Sensor [L1]?` …) are guesses. Compare with mBlock (language: Deutsch)
-      and fix them in `code/*.sb`. Standard Scratch blocks (`falls`, `wiederhole`, `setze`, `Stoppuhr` …) are correct.
-- [ ] **Python names** are checked against Makeblock's `makeblock` package (live mode), not yet on the device:
-      `cyberpi.is_tiltleft()`, `cyberpi.is_shake()`, `cyberpi.controller.is_press("a"|"b"|"up"|…)`,
-      `cyberpi.get_loudness()`, `cyberpi.timer.get()/reset()`, `cyberpi.led.on(r, g, b, id)`, `cyberpi.led.play("rainbow")`,
-      `cyberpi.audio.play_tone(hz, s)`, `cyberpi.pocket.motor_drive(l, r)`, `cyberpi.pocket.servo_set(angle, port)`,
-      `cyberpi.ultrasonic2.get(1)`, `cyberpi.quad_rgb_sensor.is_line(ch)`, `….get_offset_track(1)`.
-- [ ] **Not confirmed at all:** servo port name `"s1"`, line sensor channel names `"L1"`/`"R1"`,
-      `display.show_label(text, 32, 0, 0)` with numeric coordinates, umlauts on the CyberPi screen.
+**Checked against mBlock (web IDE, Deutsch, 2026-12-10/11)** – labels in `tools/mblock-bloecke-de.txt`,
+Python read from mBlock's code preview (`tools/mblock-check/`):
+
+- CyberPi blocks: Anzeige, LED, Audio, Sensing, Bewegungserkennung, Ereignisse, Steuerung, Operatoren (labels, dropdown values, colors)
+- Python: `console.println/clear`, `display.show_label(text, 24, "center", index=0)`, `led.on(r, g, b, id)`, `led.off`,
+  `led.play("rainbow")`, `audio.play_tone`, `timer.reset/get`, `get_loudness("maximum")`, `get_shakeval()`,
+  `is_tiltleft()`, `controller.is_press("up"|"a")`, `random.randint`; "warte bis" → `while not …: pass`
+
+**Still open:**
+
+- [ ] Extension blocks (Pocket Shield motors/servo, Ultrasonic Sensor 2, Quad RGB Sensor): labels and Python.
+      mBlock asks for consent to its privacy notice before adding extensions; not accepted by the script.
+      Unconfirmed: `pocket.motor_drive`, `pocket.servo_set(angle, "s1")`, `ultrasonic2.get(1)`, `quad_rgb_sensor.is_line("L1")`.
+- [ ] Variable blocks (`setze … auf`, `ändere … um`) and custom blocks (`Definiere …`, "Block erstellen"): assumed Scratch German.
+- [ ] mBlock wraps generated code in `@event.start def on_start():`; the book uses plain top-level code. Test that it runs in Upload mode.
+- [ ] Umlauts on the CyberPi screen (the book uses "ue" etc. on screen texts).
 - [ ] Motor direction: `motoren()` reverses the right motor; flip if the Lego build differs.
-- [ ] Replace all "Bild folgt" placeholders (see `bilder/PROMPTS.md`).
+- [ ] Replace the remaining "Bild folgt" placeholders (BrickLink Studio renders, see `bilder/PROMPTS.md`).

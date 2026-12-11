@@ -21,7 +21,7 @@
 == Wie funktioniert das?
 
 #kasten(art: "idee")[
-  Der *Bewegungssensor* im CyberPi merkt, wenn du ihn schüttelst. Dann holt sich der CyberPi eine *Zufallszahl* von 1 bis 6, genau wie ein echter Würfel. Niemand kann vorhersagen, welche Zahl kommt, nicht einmal der Computer selbst.
+  Der *Bewegungssensor* im CyberPi merkt, wenn du ihn schüttelst. Dann holt sich der CyberPi eine *zufällige Zahl* zwischen 1 und 6, genau wie ein echter Würfel. Niemand kann vorhersagen, welche Zahl kommt, nicht einmal der Computer selbst.
 
   Damit es spannend wird, zeigt er vorher achtmal ganz schnell irgendeine Zahl: Das ist die *Animation*, wie ein rollender Würfel.
 ]
@@ -33,7 +33,7 @@
 ]
 
 #code-paar(k, "wuerfel", teil: "warten", nummer: 2, titel: "Warten aufs Schütteln")[
-  „warte bis“ hält das Programm an, bis etwas passiert, hier: bis der CyberPi geschüttelt wird.
+  „warte bis“ hält das Programm an, bis etwas passiert, hier: bis die *Schüttelstärke* größer als 50 ist. Je kräftiger du schüttelst, desto größer wird die Zahl.
 ]
 
 #code-paar(k, "wuerfel", teil: "rollen", nummer: 3, titel: "Der Würfel rollt")[
@@ -41,7 +41,7 @@
 ]
 
 #kasten(art: "profi", titel: "Python-Ecke")[
-  „wiederhole 8-mal“ heißt in Python `for i in range(8):`. Python zählt dabei mit: `i` ist erst 0, dann 1, 2 … bis 7. Das sind auch acht Durchgänge, denn Programmierer fangen bei 0 an zu zählen!
+  „wiederhole 8“ heißt in Python `for i in range(8):`. Python zählt dabei mit: `i` ist erst 0, dann 1, 2 … bis 7. Das sind auch acht Durchgänge, denn Programmierer fangen bei 0 an zu zählen!
 
   `str(zahl)` macht aus der Zahl einen Text, damit das Display sie anzeigen kann.
 ]

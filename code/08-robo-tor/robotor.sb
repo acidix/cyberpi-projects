@@ -1,28 +1,28 @@
 //== start
-wenn CyberPi startet :: hat #FFBF00
+wenn CyberPi gestartet wird :: hat #FFBF00
 setze [Tore v] auf (0)
-setze Stoppuhr zurück
-lösche Bildschirm :: #9966FF
-zeige [Tore: 0] an :: #9966FF
+Stoppuhr zurücksetzen :: #FF6F00
+Bildschirminhalt löschen :: #6739B6
+schreibe [Tore: 0] und neue Zeile :: #6739B6
 //== -
 wiederhole fortlaufend
 //== ball
-falls <(Ultraschall Entfernung (cm) :: #2E8FD6) < (8)>, dann
+wenn <(Ultraschall Entfernung (cm) :: #2E8FD6) < (8)>, dann
   ändere [Tore v] um (1)
-  lösche Bildschirm :: #9966FF
-  zeige [TOOOR!] groß an :: #9966FF
-  spiele LED-Animation [Regenbogen v] :: #FF6680
-  spiele Ton mit Frequenz (523) Hz für (0.15) Sekunden :: #CF63CF
-  spiele Ton mit Frequenz (659) Hz für (0.15) Sekunden :: #CF63CF
-  spiele Ton mit Frequenz (784) Hz für (0.4) Sekunden :: #CF63CF
+  Bildschirminhalt löschen :: #6739B6
+  zeige Beschriftung [1 v] [TOOOR!] an [mittig v] durch [groß v] pixel :: #6739B6
+  spiele LED-Animation [regenbogen v] ganz :: #9300D8
+  spiele Ton mit (523) Hz für (0.15) s :: #AB47BC
+  spiele Ton mit (659) Hz für (0.15) s :: #AB47BC
+  spiele Ton mit (784) Hz für (0.4) s :: #AB47BC
   warte bis <(Ultraschall Entfernung (cm) :: #2E8FD6) > (8)>
-  lösche Bildschirm :: #9966FF
-  zeige (verbinde [Tore: ] und (Tore)) an :: #9966FF
+  Bildschirminhalt löschen :: #6739B6
+  schreibe (verbinde [Tore: ] mit (Tore)) und neue Zeile :: #6739B6
 Ende
 //== torwart
-falls <(Stoppuhr) > (0.8)>, dann
-  setze Servo [S1 v] auf (Zufallszahl von (45) bis (135)) Grad :: #0FBD8C
-  setze Stoppuhr zurück
+wenn <(Stoppuhr :: #FF6F00) > (0.8)>, dann
+  setze Servo [S1 v] auf (zufällige Zahl zwischen (45) und (135)) Grad :: #0FBD8C
+  Stoppuhr zurücksetzen :: #FF6F00
 Ende
 //== -
 Ende

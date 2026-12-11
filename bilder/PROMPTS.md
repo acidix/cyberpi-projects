@@ -100,3 +100,42 @@ Werden erstellt, sobald die Modelle in Studio gebaut sind. Einstellungen: weiße
 | `00-cyberpi-tour.png` | CyberPi mit Pocket Shield von oben, Tageslicht, neutraler Hintergrund. Beschriftungen setze ich danach im Buch. |
 | `00-mblock.png` | Screenshot von mBlock: CyberPi verbunden, Upload-Modus an, Block-Palette sichtbar. Sprache: Deutsch. |
 | `10-strecke.png` | Fertige Rennstrecke von oben |
+
+## Bauschritte (KI statt Studio)
+
+Gemeinsamer Stil für alle Bauschritte (an jeden Prompt anhängen):
+
+```
+Style: clean 3D render in the style of a LEGO building instruction booklet, pure white background, isometric view from the front left and slightly above, soft even lighting, crisp details, the parts added in this step are slightly brighter than the rest. No text, no numbers, no arrows, no logos, no hands. Wide landscape format 21:9.
+```
+
+Bausteine für die Beschreibung (so heißen die Teile in den Prompts):
+
+- **CyberPi:** a palm-sized dark grey translucent handheld microcontroller with a small square color screen in the middle, a grey joystick on the left, two small grey buttons on the right and a thin rainbow LED strip along the bottom edge, sitting on a flat black battery base
+- **Motor:** a small blue LEGO-compatible gear motor block with Technic pin holes and a cross-axle output
+- **Servo:** a small grey LEGO-compatible servo motor block with Technic pin holes and a cross-axle output
+- **Ultraschallsensor:** a small ultrasonic distance sensor module with two round silver "eyes" side by side
+- **Liniensensor:** a small flat sensor board with four tiny light sensors in a row on its underside
+
+| Datei | Prompt |
+|---|---|
+| `06-bau-1.png` | A simple rectangular chassis frame built from grey LEGO Technic beams and black Technic pins, about 15 studs long and 9 studs wide, lying flat. Nothing else. |
+| `06-bau-2.png` | The same grey LEGO Technic chassis frame, now with two small blue LEGO-compatible gear motor blocks attached at the front, one on the left and one on the right side, mirrored, their cross-axle outputs pointing outwards. |
+| `06-bau-3.png` | The same LEGO Technic chassis with two blue motors, now with two large LEGO wheels with black rubber tires mounted on the motor axles, one wheel on each side. |
+| `06-bau-4.png` | The same two-wheeled LEGO Technic robot car, now with a small smooth skid or a small caster wheel at the rear center underneath the chassis, so the car stands level on three points. |
+| `06-bau-5.png` | The same two-wheeled LEGO Technic robot car, now with a palm-sized dark grey translucent handheld microcontroller (small square screen in the middle, grey joystick on the left, two grey buttons on the right, rainbow LED strip at the bottom edge) on a flat black battery base mounted on top of the chassis with Technic pins. |
+| `06-bau-6.png` | Close-up of the finished two-wheeled LEGO Technic robot car from behind: two thin cables run neatly from the two blue motors to two small connector ports on the black battery base under the handheld microcontroller, cables routed away from the wheels. |
+| `07-bau-1.png` | The two-wheeled LEGO Technic robot car with the handheld microcontroller on top, now with a small holder built from LEGO Technic beams at the front, carrying a small ultrasonic distance sensor with two round silver "eyes" that looks straight forward at bumper height. |
+| `07-bau-2.png` | Close-up of the front of the LEGO Technic robot car: a short flat cable connects the ultrasonic sensor with two round silver "eyes" to a small connector on the side of the dark grey handheld microcontroller. |
+| `08-bau-1.png` | A small football goal built from grey LEGO Technic beams: two upright posts and a crossbar, about twice as wide as a small foam ball, standing on a flat Technic base. |
+| `08-bau-2.png` | The same small LEGO Technic football goal, now with a gently sloping ramp built from LEGO plates behind the goal line that leads down into a small enclosed pocket at the back, where a ball would roll in and stay. |
+| `08-bau-3.png` | The same LEGO Technic goal with ramp and pocket, now with a small ultrasonic distance sensor with two round silver "eyes" mounted on a beam directly above the pocket, pointing straight down into it. |
+| `08-bau-4.png` | The same LEGO Technic goal, now with a small grey LEGO-compatible servo motor mounted in the middle under the crossbar, with a goalkeeper arm made of a long LEGO Technic beam hanging down from the servo axle, able to swing left and right in front of the goal. |
+| `08-bau-5.png` | The finished LEGO Technic goal with goalkeeper arm and sensor, now with a palm-sized dark grey translucent handheld microcontroller on a flat black battery base attached to the side of the goal; a thin cable runs from the servo and a flat cable from the ultrasonic sensor to the microcontroller. |
+| `09-bau-1.png` | The two-wheeled LEGO Technic robot car with handheld microcontroller on top, now with a small grey LEGO-compatible servo motor mounted low at the front, and a kicking leg made of a LEGO Technic beam on the servo axle, hanging down just above the floor in front of the car. |
+| `09-bau-2.png` | The same LEGO Technic robot car with kicking leg, the ultrasonic sensor with two round silver "eyes" now mounted a bit higher on a taller beam holder at the front, so the kicking leg can swing forward freely underneath it. |
+| `09-bau-3.png` | Close-up of the black battery base under the handheld microcontroller on the LEGO Technic robot car: the thin three-wire cable of the grey servo plugged into one of the small servo pin connectors on the side of the base. |
+| `10-bau-1.png` | View from the front and slightly below of the LEGO Technic robot car: a small flat line sensor board with four tiny light sensors in a row is mounted at the front underneath the chassis, about one centimeter above the floor, facing down. |
+| `10-bau-2.png` | The LEGO Technic robot car seen from the side: flat cables chained from the side connector of the handheld microcontroller to the ultrasonic sensor at the front, and from the ultrasonic sensor down to the line sensor board under the front of the car. |
+
+Hinweis: KI-Bilder zeigen nie genau dieselben Teile wie ein echtes Modell. Sie eignen sich als Orientierung. Für exakte Bauanleitungen später die Studio-Renders nehmen und die Bilder einfach ersetzen (gleicher Dateiname).

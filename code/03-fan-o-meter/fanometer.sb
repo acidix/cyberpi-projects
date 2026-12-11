@@ -1,34 +1,34 @@
 //== start
-wenn CyberPi startet :: hat #FFBF00
+wenn CyberPi gestartet wird :: hat #FFBF00
 setze [Rekord v] auf (0)
 //== -
 wiederhole fortlaufend
 //== messen
-setze [Laut v] auf (Lautstärke :: #5CB1D6)
-lösche Bildschirm :: #9966FF
-zeige (verbinde [Laut: ] und (Laut)) an :: #9966FF
-zeige (verbinde [Rekord: ] und (Rekord)) an :: #9966FF
+setze [Laut v] auf (Lautstärke :: #FF6F00)
+Bildschirminhalt löschen :: #6739B6
+schreibe (verbinde [Laut: ] mit (Laut)) und neue Zeile :: #6739B6
+schreibe (verbinde [Rekord: ] mit (Rekord)) und neue Zeile :: #6739B6
 //== rekord
-falls <(Laut) > (Rekord)>, dann
+wenn <(Laut) > (Rekord)>, dann
   setze [Rekord v] auf (Laut)
 Ende
 //== balken
-schalte alle LEDs aus :: #FF6680
-falls <(Laut) > (10)>, dann
-  schalte LED (1) [grün v] an :: #FF6680
+LED ausschalten [alle v] :: #9300D8
+wenn <(Laut) > (10)>, dann
+  LED [1 v] zeigt [#00ff00] :: #9300D8
 Ende
-falls <(Laut) > (30)>, dann
-  schalte LED (2) [grün v] an :: #FF6680
+wenn <(Laut) > (30)>, dann
+  LED [2 v] zeigt [#00ff00] :: #9300D8
 Ende
-falls <(Laut) > (50)>, dann
-  schalte LED (3) [gelb v] an :: #FF6680
+wenn <(Laut) > (50)>, dann
+  LED [3 v] zeigt [#ffc800] :: #9300D8
 Ende
-falls <(Laut) > (70)>, dann
-  schalte LED (4) [orange v] an :: #FF6680
+wenn <(Laut) > (70)>, dann
+  LED [4 v] zeigt [#ff6400] :: #9300D8
 Ende
-falls <(Laut) > (90)>, dann
-  schalte LED (5) [rot v] an :: #FF6680
+wenn <(Laut) > (90)>, dann
+  LED [5 v] zeigt [#ff0000] :: #9300D8
 Ende
-warte (0.1) Sekunden
+warte (0.1) Sekunde\(n\)
 //== -
 Ende

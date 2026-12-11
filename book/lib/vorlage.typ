@@ -159,14 +159,23 @@
         text(font: "Fredoka", weight: 700, size: 15pt, titel))
     }
     #body
-    #grid(columns: (1fr, 1fr), gutter: 10pt,
-      block(width: 100%, inset: 8pt, radius: 6pt, stroke: 0.8pt + farben.hell.darken(10%))[
+    // Side by side when both fit into half the width, otherwise Scratch on top of Python.
+    #layout(groesse => {
+      let halb = (groesse.width - 10pt) / 2 - 16pt
+      let scratch-breit = measure(image(svg)).width * 0.72
+      let py-breit = calc.max(..py.split("\n").map(z => z.len()))
+      let scratch-box = block(width: 100%, inset: 8pt, radius: 6pt, stroke: 0.8pt + farben.hell.darken(10%))[
         #kopf("Scratch", rgb("#FF8C1A")) \ #v(2pt) #passend(svg)
-      ],
-      block(width: 100%, inset: 8pt, radius: 6pt, fill: farben.code-bg)[
+      ]
+      let py-box = block(width: 100%, inset: 8pt, radius: 6pt, fill: farben.code-bg)[
         #kopf("Python", rgb("#3572A5")) \ #v(2pt) #raw(py, lang: "python", block: true)
-      ],
-    )
+      ]
+      if scratch-breit > halb or py-breit > 46 {
+        stack(spacing: 8pt, scratch-box, py-box)
+      } else {
+        grid(columns: (1fr, 1fr), gutter: 10pt, scratch-box, py-box)
+      }
+    })
   ]
   v(8pt)
 }

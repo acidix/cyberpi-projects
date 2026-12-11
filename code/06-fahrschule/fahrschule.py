@@ -5,7 +5,7 @@ import time
 def motoren(links, rechts):
     cyberpi.pocket.motor_drive(links, -rechts)
 #== start
-cyberpi.display.clear()
+cyberpi.console.clear()
 cyberpi.console.println("A = Los!")
 while not cyberpi.controller.is_press("a"):
     pass

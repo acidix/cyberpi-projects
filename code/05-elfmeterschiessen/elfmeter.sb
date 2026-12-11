@@ -1,38 +1,38 @@
 //== anstoss
-wenn CyberPi startet :: hat #FFBF00
+wenn CyberPi gestartet wird :: hat #FFBF00
 setze [Tore v] auf (0)
 //== -
-wiederhole (5) mal
+wiederhole (5)
 //== zielen
-lösche Bildschirm :: #9966FF
-zeige [Kippen = zielen, A = Schuss!] an :: #9966FF
-warte bis <Taste [A v] gedrückt? :: #5CB1D6>
-falls <nach links geneigt? :: #5CB1D6>, dann
+Bildschirminhalt löschen :: #6739B6
+schreibe [Kippen = zielen, A = Schuss!] und neue Zeile :: #6739B6
+warte bis <Taste [A v] gedrückt? :: #FF6F00>
+wenn <[Nach links gekippt v] ? :: #FF6F00>, dann
   setze [Ziel v] auf (1)
 sonst
-  falls <nach rechts geneigt? :: #5CB1D6>, dann
+  wenn <[Nach rechts gekippt v] ? :: #FF6F00>, dann
     setze [Ziel v] auf (3)
   sonst
     setze [Ziel v] auf (2)
   Ende
 Ende
 //== torwart
-setze [Torwart v] auf (Zufallszahl von (1) bis (3))
+setze [Torwart v] auf (zufällige Zahl zwischen (1) und (3))
 //== entscheidung
-lösche Bildschirm :: #9966FF
-falls <(Ziel) = (Torwart)>, dann
-  zeige [Gehalten!] an :: #9966FF
-  spiele Ton mit Frequenz (200) Hz für (0.5) Sekunden :: #CF63CF
+Bildschirminhalt löschen :: #6739B6
+wenn <(Ziel) = (Torwart)>, dann
+  schreibe [Gehalten!] und neue Zeile :: #6739B6
+  spiele Ton mit (200) Hz für (0.5) s :: #AB47BC
 sonst
   ändere [Tore v] um (1)
-  zeige [TOOOR!] an :: #9966FF
-  spiele LED-Animation [Regenbogen v] :: #FF6680
-  spiele Ton mit Frequenz (523) Hz für (0.2) Sekunden :: #CF63CF
-  spiele Ton mit Frequenz (784) Hz für (0.4) Sekunden :: #CF63CF
+  schreibe [TOOOR!] und neue Zeile :: #6739B6
+  spiele LED-Animation [regenbogen v] ganz :: #9300D8
+  spiele Ton mit (523) Hz für (0.2) s :: #AB47BC
+  spiele Ton mit (784) Hz für (0.4) s :: #AB47BC
 Ende
 //== -
-warte (2) Sekunden
+warte (2) Sekunde\(n\)
 Ende
 //== abpfiff
-lösche Bildschirm :: #9966FF
-zeige (verbinde [Tore: ] und (Tore)) an :: #9966FF
+Bildschirminhalt löschen :: #6739B6
+schreibe (verbinde [Tore: ] mit (Tore)) und neue Zeile :: #6739B6

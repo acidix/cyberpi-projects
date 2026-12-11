@@ -5,7 +5,7 @@ import time
 zeiten = []                      # eine Liste: viele Werte in einer Variable
 
 for runde in range(5):
-    cyberpi.display.clear()
+    cyberpi.console.clear()
     cyberpi.console.println("Runde " + str(runde + 1) + " von 5")
     cyberpi.led.on(255, 0, 0)
     time.sleep(random.randint(2, 5))
@@ -20,6 +20,6 @@ for runde in range(5):
 
 zeiten.sort()                    # sortieren: kleinste Zeit zuerst
 schnitt = round(sum(zeiten) / len(zeiten))
-cyberpi.display.clear()
+cyberpi.console.clear()
 cyberpi.console.println("Bestzeit: " + str(zeiten[0]) + " ms")
 cyberpi.console.println("Schnitt: " + str(schnitt) + " ms")

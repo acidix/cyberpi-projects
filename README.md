@@ -53,9 +53,9 @@ Python read from mBlock's code preview (`tools/mblock-check/`):
 **Still open:**
 
 - [x] Extension block labels (Pocket Shield, Ultraschallsensor 2, Quad-RGB-Sensor) taken from mBlock screenshots (2026-12-12).
-- [ ] Extension Python not confirmed: `cyberpi.pocket.motor_drive(l, r)`, `cyberpi.pocket.servo_set(angle, "S1")`,
-      `mbuild.ultrasonic2.get(1)`, `mbuild.quad_rgb_sensor.is_line("L1", 1)`, `….get_offset_track(1)`; port name "S1" and
-      probe dropdown values "(3) L1" / "(2) R1" are guesses. Check with mBlock's code preview (orange "</>" tab).
+- [x] Extension Python confirmed in mBlock's code preview (2026-12-12): `cyberpi.pocket.motor_drive(l, r)`,
+      `cyberpi.pocket.servo_set(angle, "S1")`, `mbuild.quad_rgb_sensor.is_line("L1", 1)`, `mbuild.ultrasonic2.get(1)`.
+- [ ] Probe dropdown text in the Quad-RGB block ("(3) L1" / "(2) R1" in the book) and `get_offset_track(1)` (Profis chapter).
 - [ ] Variable blocks (`setze … auf`, `ändere … um`) and custom blocks (`Definiere …`, "Block erstellen"): assumed Scratch German.
 - [ ] mBlock wraps generated code in `@event.start def on_start():`; the book uses plain top-level code. Test that it runs in Upload mode.
 - [ ] Umlauts on the CyberPi screen (the book uses "ue" etc. on screen texts).

@@ -1,5 +1,6 @@
 #== start
 import cyberpi
+import mbuild
 import random
 
 tore = 0
@@ -9,7 +10,7 @@ cyberpi.console.println("Tore: 0")
 #== -
 while True:
     #== ball
-    if cyberpi.ultrasonic2.get(1) < 8:
+    if mbuild.ultrasonic2.get(1) < 8:
         tore = tore + 1
         cyberpi.console.clear()
         cyberpi.display.show_label("TOOOR!", 24, "center", index=0)
@@ -17,12 +18,12 @@ while True:
         cyberpi.audio.play_tone(523, 0.15)
         cyberpi.audio.play_tone(659, 0.15)
         cyberpi.audio.play_tone(784, 0.4)
-        while not cyberpi.ultrasonic2.get(1) > 8:
+        while not mbuild.ultrasonic2.get(1) > 8:
             pass
         cyberpi.console.clear()
         cyberpi.console.println("Tore: " + str(tore))
     #== torwart
     if cyberpi.timer.get() > 0.8:
         winkel = random.randint(45, 135)
-        cyberpi.pocket.servo_set(winkel, "s1")
+        cyberpi.pocket.servo_set(winkel, "S1")
         cyberpi.timer.reset()

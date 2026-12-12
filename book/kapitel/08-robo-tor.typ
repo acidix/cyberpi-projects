@@ -38,7 +38,7 @@
 #bauschritt(5, "08-bau-5.png", beschreibung: "Studio-Render oder Foto: CyberPi seitlich am Tor, Servo an S1, Sensor am mBuild-Anschluss")[*Anschließen.* CyberPi seitlich ans Tor. Servo an *S1*, Sensor an den mBuild-Anschluss.]
 
 #kasten(art: "achtung", titel: "Erst messen!")[
-  Wie weit ist der Boden der Tasche weg, wie nah der Ball? Das ist bei jedem Tor anders. Baue dir ein kleines Testprogramm, das in einer Schleife die *Ultraschall-Entfernung* anzeigt. Miss einmal ohne und einmal mit Ball. Die Grenze im Programm (8 cm) muss *zwischen* den beiden Zahlen liegen.
+  Wie weit ist der Boden der Tasche weg, wie nah der Ball? Das ist bei jedem Tor anders. Baue dir ein kleines Testprogramm, das in einer Schleife den *Abstand zu einem Objekt* anzeigt. Miss einmal ohne und einmal mit Ball. Die Grenze im Programm (8 cm) muss *zwischen* den beiden Zahlen liegen.
 ]
 
 == Programmieren: Schritt für Schritt

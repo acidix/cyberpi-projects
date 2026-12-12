@@ -1,6 +1,6 @@
 //== motoren
 Definiere motoren (links) (rechts)
-Motoren M1 (links :: custom-arg) % M2 ((0) - (rechts :: custom-arg)) % :: #0FBD8C
+Setze M1-Leistung auf (links :: custom-arg) %, Motorleistung M2 auf ((0) - (rechts :: custom-arg)) % :: #4A9FF5
 //== start
 wenn CyberPi gestartet wird :: hat #FFBF00
 Bildschirminhalt löschen :: #6739B6

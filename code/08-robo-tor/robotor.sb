@@ -7,7 +7,7 @@ schreibe [Tore: 0] und neue Zeile :: #6739B6
 //== -
 wiederhole fortlaufend
 //== ball
-wenn <(Ultraschall Entfernung (cm) :: #2E8FD6) < (8)>, dann
+wenn <(Ultraschallsensor 2 [1 v] Abstand zu einem Objekt \(cm\) :: #4BA884) < (8)>, dann
   ändere [Tore v] um (1)
   Bildschirminhalt löschen :: #6739B6
   zeige Beschriftung [1 v] [TOOOR!] an [mittig v] durch [groß v] pixel :: #6739B6
@@ -15,13 +15,13 @@ wenn <(Ultraschall Entfernung (cm) :: #2E8FD6) < (8)>, dann
   spiele Ton mit (523) Hz für (0.15) s :: #AB47BC
   spiele Ton mit (659) Hz für (0.15) s :: #AB47BC
   spiele Ton mit (784) Hz für (0.4) s :: #AB47BC
-  warte bis <(Ultraschall Entfernung (cm) :: #2E8FD6) > (8)>
+  warte bis <(Ultraschallsensor 2 [1 v] Abstand zu einem Objekt \(cm\) :: #4BA884) > (8)>
   Bildschirminhalt löschen :: #6739B6
   schreibe (verbinde [Tore: ] mit (Tore)) und neue Zeile :: #6739B6
 Ende
 //== torwart
 wenn <(Stoppuhr :: #FF6F00) > (0.8)>, dann
-  setze Servo [S1 v] auf (zufällige Zahl zwischen (45) und (135)) Grad :: #0FBD8C
+  Servo [S1 v] Winkel auf (zufällige Zahl zwischen (45) und (135)) ° setzen :: #4A9FF5
   Stoppuhr zurücksetzen :: #FF6F00
 Ende
 //== -

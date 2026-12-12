@@ -1,28 +1,32 @@
 #== motoren
+import event
 import cyberpi
 import time
 
 def motoren(links, rechts):
     cyberpi.pocket.motor_drive(links, -rechts)
+
 #== start
-fahrzeit = 10
-cyberpi.pocket.servo_set(0, "S1")
+@event.start
+def on_start():
+    fahrzeit = 10
+    cyberpi.pocket.servo_set(0, "S1")
 #== -
-while True:
+    while True:
     #== einstellen
-    cyberpi.console.clear()
-    cyberpi.console.println("Fahrzeit: " + str(fahrzeit))
-    if cyberpi.controller.is_press("up"):
-        fahrzeit = fahrzeit + 1
-    if cyberpi.controller.is_press("down"):
-        fahrzeit = fahrzeit - 1
+        cyberpi.console.clear()
+        cyberpi.console.println("Fahrzeit: " + str(fahrzeit))
+        if cyberpi.controller.is_press("up"):
+            fahrzeit = fahrzeit + 1
+        if cyberpi.controller.is_press("down"):
+            fahrzeit = fahrzeit - 1
     #== schuss
-    if cyberpi.controller.is_press("a"):
-        motoren(60, 60)
-        time.sleep(fahrzeit / 10)
-        motoren(0, 0)
-        cyberpi.pocket.servo_set(120, "S1")
-        time.sleep(0.3)
-        cyberpi.pocket.servo_set(0, "S1")
+        if cyberpi.controller.is_press("a"):
+            motoren(60, 60)
+            time.sleep(fahrzeit / 10)
+            motoren(0, 0)
+            cyberpi.pocket.servo_set(120, "S1")
+            time.sleep(0.3)
+            cyberpi.pocket.servo_set(0, "S1")
     #== -
-    time.sleep(0.2)
+        time.sleep(0.2)

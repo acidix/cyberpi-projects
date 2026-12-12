@@ -1,5 +1,6 @@
 #== motoren
 import cyberpi
+import mbuild
 import time
 
 def motoren(links, rechts):
@@ -12,7 +13,7 @@ while not cyberpi.controller.is_press("a"):
 #== -
 while True:
     #== messen
-    abstand = cyberpi.ultrasonic2.get(1)
+    abstand = mbuild.ultrasonic2.get(1)
     cyberpi.console.clear()
     cyberpi.console.println(str(round(abstand)) + " cm")
     #== fahren

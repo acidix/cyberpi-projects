@@ -49,7 +49,7 @@ Im Robo-Elfmeter musstest du das Auto genau vor den Ball stellen. Der *Torjäger
 #code-python("profis", "torjaeger")
 
 #kasten(art: "idee", titel: "Neu: Funktionen mit return")[
-  `abstand()` ist eine Funktion, die etwas *zurückgibt*. Statt jedes Mal `cyberpi.ultrasonic2.get(1)` zu schreiben, reicht `abstand()`. Das Programm wird dadurch viel lesbarer.
+  `abstand()` ist eine Funktion, die etwas *zurückgibt*. Statt jedes Mal `mbuild.ultrasonic2.get(1)` zu schreiben, reicht `abstand()`. Das Programm wird dadurch viel lesbarer.
 ]
 
 #kasten(art: "probier")[

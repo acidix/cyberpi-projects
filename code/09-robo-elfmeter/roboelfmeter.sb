@@ -1,10 +1,10 @@
 //== motoren
 Definiere motoren (links) (rechts)
-Motoren M1 (links :: custom-arg) % M2 ((0) - (rechts :: custom-arg)) % :: #0FBD8C
+Setze M1-Leistung auf (links :: custom-arg) %, Motorleistung M2 auf ((0) - (rechts :: custom-arg)) % :: #4A9FF5
 //== start
 wenn CyberPi gestartet wird :: hat #FFBF00
 setze [Fahrzeit v] auf (10)
-setze Servo [S1 v] auf (0) Grad :: #0FBD8C
+Servo [S1 v] Winkel auf (0) ° setzen :: #4A9FF5
 //== -
 wiederhole fortlaufend
 //== einstellen
@@ -21,9 +21,9 @@ wenn <Taste [A v] gedrückt? :: #FF6F00>, dann
   motoren (60) (60) :: custom
   warte ((Fahrzeit) / (10)) Sekunde\(n\)
   motoren (0) (0) :: custom
-  setze Servo [S1 v] auf (120) Grad :: #0FBD8C
+  Servo [S1 v] Winkel auf (120) ° setzen :: #4A9FF5
   warte (0.3) Sekunde\(n\)
-  setze Servo [S1 v] auf (0) Grad :: #0FBD8C
+  Servo [S1 v] Winkel auf (0) ° setzen :: #4A9FF5
 Ende
 //== -
 warte (0.2) Sekunde\(n\)

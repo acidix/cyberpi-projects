@@ -1,6 +1,6 @@
 //== motoren
 Definiere motoren (links) (rechts)
-Motoren M1 (links :: custom-arg) % M2 ((0) - (rechts :: custom-arg)) % :: #0FBD8C
+Setze M1-Leistung auf (links :: custom-arg) %, Motorleistung M2 auf ((0) - (rechts :: custom-arg)) % :: #4A9FF5
 //== start
 wenn CyberPi gestartet wird :: hat #FFBF00
 Bildschirminhalt löschen :: #6739B6
@@ -9,7 +9,7 @@ warte bis <Taste [A v] gedrückt? :: #FF6F00>
 //== -
 wiederhole fortlaufend
 //== messen
-setze [Abstand v] auf (Ultraschall Entfernung (cm) :: #2E8FD6)
+setze [Abstand v] auf (Ultraschallsensor 2 [1 v] Abstand zu einem Objekt \(cm\) :: #4BA884)
 Bildschirminhalt löschen :: #6739B6
 schreibe (verbinde (Abstand) mit [ cm]) und neue Zeile :: #6739B6
 //== fahren

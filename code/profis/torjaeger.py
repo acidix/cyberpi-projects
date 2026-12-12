@@ -1,18 +1,19 @@
 import cyberpi
+import mbuild
 import time
 
 def motoren(links, rechts):
     cyberpi.pocket.motor_drive(links, -rechts)
 
 def abstand():
-    return cyberpi.ultrasonic2.get(1)
+    return mbuild.ultrasonic2.get(1)
 
 def schuss():
-    cyberpi.pocket.servo_set(120, "s1")
+    cyberpi.pocket.servo_set(120, "S1")
     time.sleep(0.3)
-    cyberpi.pocket.servo_set(0, "s1")
+    cyberpi.pocket.servo_set(0, "S1")
 
-cyberpi.pocket.servo_set(0, "s1")
+cyberpi.pocket.servo_set(0, "S1")
 cyberpi.console.println("A = Ball suchen")
 while not cyberpi.controller.is_press("a"):
     pass

@@ -1,6 +1,6 @@
 //== motoren
 Definiere motoren (links) (rechts)
-Motoren M1 (links :: custom-arg) % M2 ((0) - (rechts :: custom-arg)) % :: #0FBD8C
+Setze M1-Leistung auf (links :: custom-arg) %, Motorleistung M2 auf ((0) - (rechts :: custom-arg)) % :: #4A9FF5
 //== start
 wenn CyberPi gestartet wird :: hat #FFBF00
 Bildschirminhalt löschen :: #6739B6
@@ -9,20 +9,20 @@ warte bis <Taste [A v] gedrückt? :: #FF6F00>
 //== -
 wiederhole fortlaufend
 //== linie
-wenn <Linie unter Sensor [L1 v]? :: #2E8FD6>, dann
+wenn <Quad-RGB-Sensor [1 v] Sonde [(3) L1 v] erkennt [Linie v] ? :: #4BA884>, dann
   motoren (10) (50) :: custom
 sonst
-  wenn <Linie unter Sensor [R1 v]? :: #2E8FD6>, dann
+  wenn <Quad-RGB-Sensor [1 v] Sonde [(2) R1 v] erkennt [Linie v] ? :: #4BA884>, dann
     motoren (50) (10) :: custom
   sonst
     motoren (40) (40) :: custom
   Ende
 Ende
 //== hindernis
-wenn <(Ultraschall Entfernung (cm) :: #2E8FD6) < (15)>, dann
+wenn <(Ultraschallsensor 2 [1 v] Abstand zu einem Objekt \(cm\) :: #4BA884) < (15)>, dann
   motoren (0) (0) :: custom
   LED [alle v] zeigt [#ff0000] :: #9300D8
-  warte bis <(Ultraschall Entfernung (cm) :: #2E8FD6) > (15)>
+  warte bis <(Ultraschallsensor 2 [1 v] Abstand zu einem Objekt \(cm\) :: #4BA884) > (15)>
   LED ausschalten [alle v] :: #9300D8
 Ende
 //== -

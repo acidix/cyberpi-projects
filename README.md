@@ -56,7 +56,7 @@ Python read from mBlock's code preview (`tools/mblock-check/`):
 - [x] Extension Python confirmed in mBlock's code preview (2026-12-12): `cyberpi.pocket.motor_drive(l, r)`,
       `cyberpi.pocket.servo_set(angle, "S1")`, `mbuild.quad_rgb_sensor.is_line("L1", 1)`, `mbuild.ultrasonic2.get(1)`.
 - [x] Probe dropdown text "(3) L1" / "(2) R1" confirmed.
-- [ ] `mbuild.quad_rgb_sensor.get_offset_track(1)` (Profis chapter).
+- [x] `mbuild.quad_rgb_sensor.get_offset_track(1)` confirmed in mBlock (sign of the value still to check on the device).
 - [ ] Variable blocks (`setze … auf`, `ändere … um`) and custom blocks (`Definiere …`, "Block erstellen"): assumed Scratch German.
 - [x] Python uses mBlock's frame `import event` + `@event.start def on_start():`, like mBlock's code preview.
 - [ ] Umlauts on the CyberPi screen (the book uses "ue" etc. on screen texts).

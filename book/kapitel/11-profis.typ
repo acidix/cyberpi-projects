@@ -10,6 +10,7 @@ Du hast alle zehn Projekte geschafft? Dann bist du jetzt bereit für *echtes Pyt
   columns: (1fr, 1.3fr), inset: 7pt, stroke: 0.6pt + farben.grau.lighten(40%),
   fill: (x, y) => if y == 0 { farben.leipzig.lighten(85%) } else if calc.even(y) { farben.hell },
   [*Scratch*], [*Python*],
+  [wenn CyberPi gestartet wird], [`@event.start` + `def on_start():`],
   [setze [Tore] auf (0)], [`tore = 0`],
   [ändere [Tore] um (1)], [`tore = tore + 1`],
   [wiederhole (5)], [`for i in range(5):`],

@@ -44,6 +44,10 @@
   Wenn der CyberPi startet, löscht er den Bildschirm und fragt freundlich nach.
 ]
 
+#kasten(art: "profi", titel: "Python-Ecke")[
+  Der gelbe Startblock „wenn CyberPi gestartet wird“ heißt in Python `@event.start` mit `def on_start():` darunter. Alles, was darunter *eingerückt* steht (also 4 Leerzeichen weiter rechts), läuft los, sobald der CyberPi startet. Genau so schreibt es auch mBlock: Klick in mBlock rechts auf den orangen Reiter „</>“, dann siehst du den Python-Code zu deinen Blöcken.
+]
+
 #code-paar(k, "stimmung", teil: "froh", nummer: 2, titel: "Gute Laune")[
   *Wenn* der Joystick nach oben gedrückt wird, zeigt der CyberPi ein lachendes Gesicht, schaltet die LEDs grün und spielt drei Töne, die nach oben klettern. Das klingt fröhlich!
 ]

@@ -72,5 +72,5 @@
 #kasten(art: "probier")[
   + *Torjubel:* Bei einem neuen Rekord spielt der CyberPi eine kleine Fanfare.
   + *Flüster-Challenge:* Wer schafft es, 10 Sekunden lang *unter* 10 zu bleiben?
-  + *Fan-Duell:* Kind 1 jubelt, dann Kind 2. Der CyberPi merkt sich beide Rekorde und zeigt am Ende den Sieger.
+  + *Fan-Duell:* #kind1 jubelt, dann #(kind2). Der CyberPi merkt sich beide Rekorde und zeigt am Ende den Sieger.
 ]

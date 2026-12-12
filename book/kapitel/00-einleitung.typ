@@ -72,7 +72,7 @@ In jedem Projekt findest du diese Kästen:
 
 == Zu zweit programmieren
 
-Kind 1 und Kind 2, ihr seid ein Team! Profis arbeiten oft zu zweit an einem Computer, und das hat einen Namen: *Pair Programming*. Einer ist der *Pilot* und hat die Maus. Der andere ist der *Navigator*, liest im Buch vor und passt auf, dass nichts vergessen wird. Nach jedem Schritt wird getauscht!
+#kinder, ihr seid ein Team! Profis arbeiten oft zu zweit an einem Computer, und das hat einen Namen: *Pair Programming*. Einer ist der *Pilot* und hat die Maus. Der andere ist der *Navigator*, liest im Buch vor und passt auf, dass nichts vergessen wird. Nach jedem Schritt wird getauscht!
 
 #kasten(art: "achtung", titel: "Keine Umlaute auf dem Display")[
   Der CyberPi kann vielleicht keine Umlaute anzeigen. Darum schreiben wir auf dem Display *ue* statt *ü*, also „Schuettel mich!“. Probiert ruhig aus, ob „ü“ trotzdem klappt!

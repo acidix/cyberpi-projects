@@ -3,6 +3,12 @@
 
 #let manifest = json("/build/manifest.json")
 
+// The kids' names are not in the repo: `make` reads them from the gitignored .env
+// and passes them as --input kind1=… --input kind2=…
+#let kind1 = sys.inputs.at("kind1", default: "Kind 1")
+#let kind2 = sys.inputs.at("kind2", default: "Kind 2")
+#let kinder = kind1 + " und " + kind2
+
 // ---------- Colors ----------
 #let farben = (
   rasen: rgb("#2E9E5B"),      // Stufe 1: Einsteiger

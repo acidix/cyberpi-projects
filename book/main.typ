@@ -16,14 +16,14 @@
   #v(1cm)
   #bild("titel.png", beschreibung: "Erfinder-Werkbank: CyberPi, Lego-Auto, Kabel, Sensoren, ein kleiner Ball", hoehe: 11cm)
   #v(1fr)
-  #text(font: "Fredoka", weight: 600, size: 18pt)[für Kind 1 und Kind 2]
+  #text(font: "Fredoka", weight: 600, size: 18pt)[für #kinder]
 ]
 
 // ---------- Dedication ----------
 #page(footer: none)[
   #v(1fr)
   #align(center)[
-    #text(font: "Fredoka", weight: 600, size: 16pt)[Für Kind 1 und Kind 2]
+    #text(font: "Fredoka", weight: 600, size: 16pt)[Für #kinder]
     #v(0.4cm)
     #text(size: 12pt, style: "italic")[Frohe Weihnachten! \ Viel Spaß beim Bauen, Tüfteln und Ausprobieren. \ Mama und Papa]
   ]

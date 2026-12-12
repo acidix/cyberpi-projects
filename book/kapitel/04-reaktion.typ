@@ -5,7 +5,7 @@
 #projekt(
   nr: 4,
   titel: "Reaktions-Duell",
-  untertitel: "Wer ist schneller: Kind 1 oder Kind 2?",
+  untertitel: "Wer ist schneller: " + kind1 + " oder " + kind2 + "?",
   stufe: "1",
   schwer: 2,
   zeit: "1–2 Nachmittage",

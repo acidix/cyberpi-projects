@@ -1,6 +1,6 @@
 # Die Erfinder-Werkstatt: 10 CyberPi-Projekte
 
-A German project book with 10 Makeblock CyberPi projects (football and Lego cars) for Kind 1 and Kind 2.
+A German project book with 10 Makeblock CyberPi projects (football and Lego cars) for two kids. Their names live in a local `.env` (not in Git), see `.env.example`.
 Written in [Typst](https://typst.app), A4, for printing as a hardcover.
 
 ## Build

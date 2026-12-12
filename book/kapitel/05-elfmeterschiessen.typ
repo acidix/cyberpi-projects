@@ -93,7 +93,7 @@ Die Schritte 2 bis 4 stehen in einer *Schleife*: „wiederhole 5“ (in Python: 
 
 #kasten(art: "probier")[
   + *Torwart verrät sich:* Zeige nach jedem Schuss an, wohin der Torwart gesprungen ist.
-  + *Zwei Spieler:* Kind 1 gegen Kind 2! Wer schießt mehr Tore? Ihr braucht dafür zwei Variablen, `Tore Kind 1` und `Tore Kind 2`.
+  + *Zwei Spieler:* #kind1 gegen #(kind2)! Wer schießt mehr Tore? Ihr braucht dafür zwei Variablen, #raw("Tore " + kind1) und #raw("Tore " + kind2).
   + *Stadion-Sound:* Erfinde deine eigene Tor-Melodie. Wie klingt die Torhymne von RB Leipzig, Barça oder Real?
   + *Profi-Torwart:* Mach den Torwart schlauer: Er springt öfter in die Ecke, in die du beim letzten Mal geschossen hast.
 ]

@@ -32,11 +32,11 @@
 
 == Bauen
 
-#bauschritt(1, "06-bau-1.png", beschreibung: "Studio-Render: Grundrahmen aus Lochbalken")[*Der Rahmen.* Baue aus langen Lochbalken einen stabilen Rahmen. Er trägt später alles.]
-#bauschritt(2, "06-bau-2.png", beschreibung: "Studio-Render: zwei Geekservo-Motoren spiegelverkehrt links und rechts am Rahmen")[*Die Motoren.* Befestige die beiden Motoren links und rechts. Achtung: Sie zeigen in *entgegengesetzte* Richtungen, also spiegelverkehrt.]
-#bauschritt(3, "06-bau-3.png", beschreibung: "Studio-Render: Räder auf den Motorachsen")[*Die Räder.* Stecke je eine Achse in die Motoren und die Räder darauf.]
-#bauschritt(4, "06-bau-4.png", beschreibung: "Studio-Render: Gleitkufe oder Stützrad hinten")[*Das Stützrad.* Hinten braucht das Auto einen dritten Punkt, auf dem es gleiten kann, zum Beispiel ein glattes rundes Teil.]
-#bauschritt(5, "06-bau-5.png", beschreibung: "Studio-Render: CyberPi mit Pocket Shield oben auf dem Rahmen, Technic-Pins")[*Das Gehirn.* Der Pocket Shield hat unten Löcher für Technic-Pins. Damit steckst du den CyberPi oben auf den Rahmen.]
+#bauschritt(1, "06-bau-1.png", beschreibung: "Render: Rahmen mit zwei langen Balken und Querbalken")[*Der Rahmen.* Leg die zwei langen Balken links und rechts neben den großen Rahmen und halte alles von unten mit zwei Querbalken und acht schwarzen Pins zusammen.]
+#bauschritt(2, "06-bau-2.png", beschreibung: "Render: zwei blaue Motoren unter dem Rahmen")[*Die Motoren.* Steck die beiden Motoren unter den Rahmen. Die Achslöcher zeigen nach außen zu den Rädern.]
+#bauschritt(3, "06-bau-3.png", beschreibung: "Render: Räder mit Reifen auf den Motorachsen")[*Die Räder.* Schieb in jeden Motor eine graue Achse und steck ein Rad mit Reifen darauf.]
+#bauschritt(4, "06-bau-4.png", beschreibung: "Render: vier türkise Balken als Gleitkufe hinten")[*Die Gleitkufe.* Stapel vier türkise Balken unter das hintere Ende und steck sie mit den blauen Pins fest. Darauf rutscht das Auto hinten über den Boden.]
+#bauschritt(5, "06-bau-5.png", beschreibung: "Render: CyberPi oben auf dem Rahmen")[*Das Gehirn.* Drück den CyberPi mit seinen vier Pins von oben auf den Rahmen. Der Bildschirm zeigt nach oben.]
 #bauschritt(6, "06-bau-6.png", beschreibung: "Studio-Render oder Foto: Kabel linker Motor an M1, rechter Motor an M2")[*Die Kabel.* Linker Motor an *M1*, rechter Motor an *M2*. Lege die Kabel so, dass sie nicht in die Räder kommen.]
 
 == Programmieren: Schritt für Schritt

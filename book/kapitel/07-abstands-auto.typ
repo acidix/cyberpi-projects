@@ -28,7 +28,7 @@
 
 == Bauen
 
-#bauschritt(1, "07-bau-1.png", beschreibung: "Studio-Render: Halterung für den Ultraschallsensor vorne am Auto")[*Die Halterung.* Baue vorne am Auto eine Halterung, sodass der Sensor gerade nach vorne schaut.]
+#bauschritt(1, "07-bau-1-vorne.png", teile: (("2×", "schwarzer Balken, 7 lang"), ("1×", "grauer Balken, 5 lang"), ("2×", "blauer langer Pin"), ("2×", "schwarzer Pin"), ("1×", "Ultraschallsensor")), beschreibung: "Render von vorne: Ultraschallsensor auf zwei senkrechten Balken vorne am Auto")[*Die Augen.* Steck zwei lange schwarze Balken senkrecht vorne an den Rahmen, halte sie unten mit dem grauen Querbalken und zwei blauen Pins fest und drück den Sensor mit zwei schwarzen Pins vorne drauf. Seine Augen schauen genau nach vorne.]
 #bauschritt(2, "07-bau-2.png", beschreibung: "Studio-Render oder Foto: Ultraschallsensor mit mBuild-Kabel am CyberPi")[*Anschließen.* Verbinde den Sensor mit dem mBuild-Kabel mit dem CyberPi (Anschluss an der Seite).]
 
 == Programmieren: Schritt für Schritt

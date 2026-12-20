@@ -10,7 +10,7 @@ def motoren(links, rechts):
 @event.start
 def on_start():
     fahrzeit = 10
-    cyberpi.pocket.servo_set(0, "S1")
+    cyberpi.pocket.servo_set(25, "S1")
 #== -
     while True:
     #== einstellen
@@ -25,8 +25,8 @@ def on_start():
             motoren(60, 60)
             time.sleep(fahrzeit / 10)
             motoren(0, 0)
-            cyberpi.pocket.servo_set(120, "S1")
+            cyberpi.pocket.servo_set(90, "S1")
             time.sleep(0.3)
-            cyberpi.pocket.servo_set(0, "S1")
+            cyberpi.pocket.servo_set(25, "S1")
     #== -
         time.sleep(0.2)

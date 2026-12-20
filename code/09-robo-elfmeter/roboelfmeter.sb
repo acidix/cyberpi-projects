@@ -4,7 +4,7 @@ Setze M1-Leistung auf (links :: custom-arg) %, Motorleistung M2 auf ((0) - (rech
 //== start
 wenn CyberPi gestartet wird :: hat #FFBF00
 setze [Fahrzeit v] auf (10)
-Servo [S1 v] Winkel auf (0) ° setzen :: #4A9FF5
+Servo [S1 v] Winkel auf (25) ° setzen :: #4A9FF5
 //== -
 wiederhole fortlaufend
 //== einstellen
@@ -21,9 +21,9 @@ wenn <Taste [A v] gedrückt? :: #FF6F00>, dann
   motoren (60) (60) :: custom
   warte ((Fahrzeit) / (10)) Sekunde\(n\)
   motoren (0) (0) :: custom
-  Servo [S1 v] Winkel auf (120) ° setzen :: #4A9FF5
+  Servo [S1 v] Winkel auf (90) ° setzen :: #4A9FF5
   warte (0.3) Sekunde\(n\)
-  Servo [S1 v] Winkel auf (0) ° setzen :: #4A9FF5
+  Servo [S1 v] Winkel auf (25) ° setzen :: #4A9FF5
 Ende
 //== -
 warte (0.2) Sekunde\(n\)

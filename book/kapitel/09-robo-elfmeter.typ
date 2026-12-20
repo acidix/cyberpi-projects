@@ -41,7 +41,7 @@
 ]
 
 #code-paar(k, "roboelfmeter", teil: "start", nummer: 2, titel: "Aufstellen")[
-  Die Fahrzeit ist in *Zehntelsekunden* gespeichert: 10 bedeutet 1 Sekunde. Der Schussarm geht in die Ausgangsposition (0°).
+  Die Fahrzeit ist in *Zehntelsekunden* gespeichert: 10 bedeutet 1 Sekunde. Der Schussarm geht in die Ausgangsposition (25°).
 ]
 
 #code-paar(k, "roboelfmeter", teil: "einstellen", nummer: 3, titel: "Einstellen mit dem Joystick")[
@@ -49,7 +49,7 @@
 ]
 
 #code-paar(k, "roboelfmeter", teil: "schuss", nummer: 4, titel: "Schuss!")[
-  Taste A: Losfahren, die eingestellte Zeit warten, anhalten. Dann schnell den Arm auf 120° und wieder zurück auf 0°. Zack!
+  Taste A: Losfahren, die eingestellte Zeit warten, anhalten. Dann schnell das Bein auf 90° (waagerecht nach vorne) und wieder zurück auf 25°. Zack!
 ]
 
 #kasten(art: "profi", titel: "Python-Ecke")[
@@ -62,8 +62,9 @@
 #code-ganz(k, "roboelfmeter")
 
 #kasten(art: "achtung", titel: "Wenn es nicht klappt")[
-  - *Der Schuss ist zu schwach:* Ein längerer Arm schießt härter. Oder der Servo schwingt weiter, zum Beispiel bis 150°.
+  - *Der Schuss ist zu schwach:* Ein längeres Bein schießt härter. Den Winkel aber nicht über 90° stellen, sonst fliegt der Ball nach oben oder das Bein stößt an den Sensor-Halter.
   - *Der Arm trifft den Ball nicht:* Hält das Auto zu früh oder zu spät an? Stelle die Fahrzeit nach.
+  - *Das Bein schwingt nach hinten statt nach vorne:* Dann ist der Servo andersherum eingebaut. Nimm 155° für die Ruhe und 90° für den Schuss.
   - *Das Auto fährt schief:* Ein Motor ist etwas schneller. Probiere `motoren (60) (57)`.
 ]
 

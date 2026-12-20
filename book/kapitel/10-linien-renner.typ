@@ -9,7 +9,7 @@
   stufe: "3",
   schwer: 3,
   zeit: "2–3 Nachmittage",
-  teile: ("Auto aus Projekt 7", "Quad-RGB-Sensor (mBuild)", "schwarzes Isolierband", "große weiße Pappe oder Papierbahnen"),
+  teile: ("Auto aus Projekt 9", "Quad-RGB-Sensor (mBuild)", "schwarzes Isolierband", "große weiße Pappe oder Papierbahnen"),
   bild-datei: "10-linienrenner-held.png",
   bild-text: "Lego-Roboterauto folgt einer schwarzen Klebeband-Rennstrecke auf weißer Pappe, Kurve, Stoppuhr-Gefühl",
 )[
@@ -53,9 +53,13 @@
 ))
 #align(center, text(size: 9pt, fill: farben.grau)[Gelb = dieses Auge sieht die schwarze Linie.])
 
+So tief hängt der Sensor: nur gut einen Zentimeter über dem Boden. Näher dran sieht er die Linie besser, aber er darf nicht schleifen.
+
+#block(fill: white, radius: 6pt, inset: 4pt, width: 100%, bild("10-sensor-seite.png", beschreibung: "Seitenansicht: Liniensensor ca. 12 mm über dem Boden", hoehe: 6.5cm, fit: "contain"))
+
 == Bauen
 
-#bauschritt(1, "10-bau-1.png", beschreibung: "Studio-Render: Quad-RGB-Sensor vorne unter dem Auto, knapp über dem Boden")[*Der Sensor.* Befestige den Quad-RGB-Sensor vorne *unter* dem Auto. Er muss sehr nah über dem Boden sein: etwa 1 Zentimeter.]
+#bauschritt(1, "10-bau-1.png", teile: (("2×", "türkiser Balken, 3 lang"), ("4×", "schwarzer Pin"), ("1×", "Liniensensor")), beschreibung: "Render von unten: Liniensensor vorne unter dem Auto")[*Der Sensor.* Steck zwei türkise Balken mit schwarzen Pins unter die Nase des Autos, sodass sie nach vorne zeigen, und drück den Liniensensor von unten daran. Seine Augen schauen auf den Boden.]
 #bauschritt(2, "10-bau-2.png", beschreibung: "Foto: mBuild-Kette CyberPi → Ultraschallsensor → Quad-RGB-Sensor")[*Anschließen.* mBuild-Sensoren kann man hintereinander stecken: CyberPi → Ultraschallsensor → Quad-RGB-Sensor.]
 #bauschritt(3, "10-strecke.png", beschreibung: "Foto von oben: Rennstrecke aus schwarzem Isolierband auf weißer Pappe, sanfte Kurven, Start-Ziel-Linie")[*Die Rennstrecke.* Klebt eine Strecke aus schwarzem Isolierband auf weiße Pappe. Die Kurven dürfen nicht zu eng sein: Nehmt einen Teller als Vorlage.]
 

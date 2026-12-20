@@ -28,10 +28,13 @@
   Die Fahrzeit stellst du mit dem Joystick ein, ohne neu zu programmieren: hoch = länger fahren, runter = kürzer. So könnt ihr auf dem Spielfeld so lange tüfteln, bis jeder Schuss sitzt. Genau so arbeiten echte Ingenieure: *ausprobieren, messen, verbessern*.
 ]
 
+#block(fill: white, radius: 6pt, inset: 4pt, width: 100%, bild("09-kick-seite.png", beschreibung: "Seitenansicht: Bein in Ruhe (25°) und beim Schuss (90°), mit Ball", hoehe: 7cm, fit: "contain"))
+#align(center, text(size: 9pt, fill: farben.grau)[Links: Ruhestellung, Servo auf 25°. Rechts: Schuss, Servo auf 90°. Das Bein schwingt nie höher als waagerecht.])
+
 == Bauen
 
-#bauschritt(1, "09-bau-1.png", beschreibung: "Studio-Render: Servo vorne unten am Auto, Schussarm aus Lochbalken")[*Der Schussarm.* Befestige den Servo vorne unten am Auto. Auf den Servo kommt ein Lochbalken als Bein, das nach vorne schwingt.]
-#bauschritt(2, "09-bau-2.png", beschreibung: "Studio-Render: Ultraschallsensor etwas höher, damit der Arm frei schwingen kann")[*Platz machen.* Der Ultraschallsensor muss eventuell etwas höher sitzen, damit der Arm frei schwingen kann.]
+#bauschritt(1, "09-bau-1.png", teile: (("–", "keine neuen Teile: nur die 2 schwarzen Pins umstecken"),), beschreibung: "Render: Ultraschallsensor zwei Löcher höher")[*Platz machen.* Zieh die zwei schwarzen Pins aus dem Sensor, schieb ihn zwei Löcher höher und steck ihn dort wieder fest. Jetzt passt der Kick-Motor darunter.]
+#bauschritt(2, "09-bau-2.png", teile: (("1×", "Servo (grau)"), ("2×", "schwarzer Pin"), ("1×", "rote Achse, 2 lang"), ("1×", "dünner grauer Balken, 5 lang")), beschreibung: "Render: Servo vorne am grauen Querbalken, Bein schräg nach unten")[*Der Schussarm.* Steck den grauen Servo mit zwei schwarzen Pins vorne an den grauen Querbalken, schieb die rote Achse in den Servo und steck das Bein darauf. Es hängt schräg nach vorne unten.]
 #bauschritt(3, "09-bau-3.png", beschreibung: "Foto: Servo-Kabel an S1")[*Anschließen.* Servo an *S1*. Die Motoren bleiben an M1 und M2.]
 
 == Programmieren: Schritt für Schritt

@@ -32,11 +32,11 @@
 
 == Bauen
 
-#bauschritt(1, "06-bau-1.png", beschreibung: "Render: Rahmen mit zwei langen Balken und Querbalken")[*Der Rahmen.* Leg die zwei langen Balken links und rechts neben den großen Rahmen und halte alles von unten mit zwei Querbalken und acht schwarzen Pins zusammen.]
-#bauschritt(2, "06-bau-2.png", beschreibung: "Render: zwei blaue Motoren unter dem Rahmen")[*Die Motoren.* Steck die beiden Motoren unter den Rahmen. Die Achslöcher zeigen nach außen zu den Rädern.]
-#bauschritt(3, "06-bau-3.png", beschreibung: "Render: Räder mit Reifen auf den Motorachsen")[*Die Räder.* Schieb in jeden Motor eine graue Achse und steck ein Rad mit Reifen darauf.]
-#bauschritt(4, "06-bau-4.png", beschreibung: "Render: vier türkise Balken als Gleitkufe hinten")[*Die Gleitkufe.* Stapel vier türkise Balken unter das hintere Ende und steck sie mit den blauen Pins fest. Darauf rutscht das Auto hinten über den Boden.]
-#bauschritt(5, "06-bau-5.png", beschreibung: "Render: CyberPi oben auf dem Rahmen")[*Das Gehirn.* Drück den CyberPi mit seinen vier Pins von oben auf den Rahmen. Der Bildschirm zeigt nach oben.]
+#bauschritt(1, "06-bau-1.png", teile: (("1×","Rahmen 11×7"),("2×","Balken, 13 lang"),("2×","Balken, 9 lang"),("8×","schwarzer Pin")), beschreibung: "Render: Rahmen mit zwei langen Balken und Querbalken")[*Der Rahmen.* Leg die zwei langen Balken links und rechts neben den großen Rahmen und halte alles von unten mit zwei Querbalken und acht schwarzen Pins zusammen.]
+#bauschritt(2, "06-bau-2.png", teile: (("2×","Motor (blau)"),), beschreibung: "Render: zwei blaue Motoren unter dem Rahmen")[*Die Motoren.* Steck die beiden Motoren unter den Rahmen. Die Achslöcher zeigen nach außen zu den Rädern.]
+#bauschritt(3, "06-bau-3.png", teile: (("2×","graue Achse, 5 lang"),("2×","Felge"),("2×","Reifen")), beschreibung: "Render: Räder mit Reifen auf den Motorachsen")[*Die Räder.* Schieb in jeden Motor eine graue Achse und steck ein Rad mit Reifen darauf.]
+#bauschritt(4, "06-bau-4.png", teile: (("4×","türkiser Balken, 3 lang"),("5×","blauer langer Pin")), beschreibung: "Render: vier türkise Balken als Gleitkufe hinten")[*Die Gleitkufe.* Stapel vier türkise Balken unter das hintere Ende und steck sie mit den blauen Pins fest. Darauf rutscht das Auto hinten über den Boden.]
+#bauschritt(5, "06-bau-5.png", teile: (("1×","CyberPi mit Pocket Shield"),), beschreibung: "Render: CyberPi oben auf dem Rahmen")[*Das Gehirn.* Drück den CyberPi mit seinen vier Pins von oben auf den Rahmen. Der Bildschirm zeigt nach oben.]
 #bauschritt(6, "06-bau-6.png", beschreibung: "Studio-Render oder Foto: Kabel linker Motor an M1, rechter Motor an M2")[*Die Kabel.* Linker Motor an *M1*, rechter Motor an *M2*. Lege die Kabel so, dass sie nicht in die Räder kommen.]
 
 == Programmieren: Schritt für Schritt

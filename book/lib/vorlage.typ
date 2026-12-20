@@ -69,11 +69,11 @@
 })
 
 // Shows bilder/<datei> if it exists, otherwise a placeholder with the description.
-#let bild(datei, beschreibung: "", hoehe: 6cm, breite: 100%) = {
+#let bild(datei, beschreibung: "", hoehe: 6cm, breite: 100%, fit: "cover") = {
   let pfad = "bilder/" + datei
   if pfad in manifest.images {
     block(width: breite, height: hoehe, clip: true, radius: 6pt,
-      image("/" + pfad, width: 100%, height: 100%, fit: "cover"))
+      image("/" + pfad, width: 100%, height: 100%, fit: fit))
   } else {
     block(
       width: breite, height: hoehe, radius: 6pt, inset: 10pt,
@@ -215,10 +215,25 @@
 }
 
 // Numbered build step with an image (for the Lego chapters)
-#let bauschritt(nr, datei, beschreibung: "", body) = block(breakable: false, width: 100%)[
+// Build-step renders are shown whole (fit: contain, white like the render background).
+// teile: parts added in this step, e.g. (("1×", "Rahmen 11×7"), ("8×", "schwarzer Pin")) — shown beside the image,
+// because pins hidden inside beams are not visible in the render.
+#let bauschritt(nr, datei, beschreibung: "", teile: (), body) = block(breakable: false, width: 100%)[
   #grid(columns: (auto, 1fr), gutter: 10pt, align: top,
     circle(radius: 12pt, fill: farben.tinte, align(center + horizon, text(fill: white, font: "Fredoka", weight: 700, str(nr)))),
-    [#body #bild(datei, beschreibung: beschreibung, hoehe: 5.5cm)])
+    [
+      #body
+      #let pic = block(fill: white, radius: 6pt, inset: 4pt, width: 100%,
+        bild(datei, beschreibung: beschreibung, hoehe: 6.8cm, fit: "contain"))
+      #if teile.len() == 0 { pic } else {
+        grid(columns: (1fr, 4.3cm), gutter: 8pt, align: top, pic,
+          block(width: 100%, fill: farben.hell, radius: 6pt, inset: 8pt)[
+            #text(font: "Fredoka", weight: 700, size: 10pt)[Das brauchst du]
+            #set text(size: 9pt)
+            #for (n, t) in teile [#grid(columns: (1.4em, 1fr), column-gutter: 4pt, text(weight: 700, n), t)]
+          ])
+      }
+    ])
 ]
 
 // ---------- Special chapters (intro, experts, appendix) ----------

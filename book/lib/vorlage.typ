@@ -16,7 +16,7 @@
   leipzig: rgb("#DD0741"),    // Stufe 3: Erfinder
   gold: rgb("#F2B705"),
   tinte: rgb("#1D2433"),
-  papier: rgb("#FFFDF7"),
+  papier: white,
   grau: rgb("#6B7280"),
   hell: rgb("#F3F4F6"),
   code-bg: rgb("#F6F8FA"),

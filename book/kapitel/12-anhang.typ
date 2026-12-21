@@ -4,6 +4,7 @@
 
 == Detektiv-Regeln für die Fehlersuche
 
+#block(breakable: false)[
 Wenn etwas nicht klappt, gehen Profis so vor:
 
 + *Ruhig bleiben.* Jeder Fehler hat einen Grund, und den finden wir.
@@ -11,6 +12,7 @@ Wenn etwas nicht klappt, gehen Profis so vor:
 + *Klein anfangen.* Baue ein Mini-Programm, das nur *eine* Sache testet: Dreht der Motor? Misst der Sensor?
 + *Anzeigen lassen.* Lass Werte auf dem Display anzeigen. Dann siehst du, was der CyberPi „denkt“.
 + *Eine Sache ändern, dann testen.* Nie fünf Dinge auf einmal ändern!
+]
 
 == Die häufigsten Probleme
 

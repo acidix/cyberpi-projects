@@ -32,6 +32,7 @@
   Der Robo-Torwart wählt per *Zufall* eine Ecke. Springt er in deine Ecke: gehalten. Sonst: *TOOOR!*
 ]
 
+#block(breakable: false)[
 Damit sich der Computer Ecken merken kann, geben wir ihnen Nummern:
 
 #align(center, table(
@@ -40,6 +41,7 @@ Damit sich der Computer Ecken merken kann, geben wir ihnen Nummern:
   [*1*], [*2*], [*3*],
   [links], [Mitte], [rechts],
 ))
+]
 
 Eine Zahl, die sich der Computer merkt, heißt *Variable*. Stell sie dir vor wie eine Schachtel mit einem Namen drauf. In unserem Spiel gibt es drei Schachteln: `Tore`, `Ziel` und `Torwart`.
 

@@ -10,6 +10,7 @@ Das Wichtigste vorweg: *Fehler gehören dazu.* Kein Programm auf der Welt funkti
 
 #bild("00-cyberpi-tour.png", beschreibung: "Foto: CyberPi von oben mit Pocket Shield, Beschriftungspfeile zu Display, Joystick, Tasten A/B, LEDs, Mikrofon, Lautsprecher, USB-C", hoehe: 7cm)
 
+#block(breakable: false)[
 Der CyberPi ist ein kleiner Computer, kaum größer als eine Tafel Schokolade. Und er steckt voller Sensoren:
 
 #grid(columns: (1fr, 1fr), gutter: 14pt,
@@ -26,6 +27,7 @@ Der CyberPi ist ein kleiner Computer, kaum größer als eine Tafel Schokolade. U
     - *Pocket Shield:* Akku plus Anschlüsse für Motoren und Servo
   ],
 )
+]
 
 #kasten(art: "achtung", titel: "Akku laden")[
   Der Akku steckt im Pocket Shield. Lade ihn über das USB-Kabel, bevor du losbaust. Mit dem Schalter am Pocket Shield schaltest du den CyberPi ein und aus.
@@ -33,12 +35,14 @@ Der CyberPi ist ein kleiner Computer, kaum größer als eine Tafel Schokolade. U
 
 == So programmierst du: mBlock
 
+#block(breakable: false)[
 Programmiert wird mit *mBlock*, einem Programm für den Computer, das wie Scratch aussieht. So geht's:
 
 + mBlock 5 öffnen und den CyberPi mit dem USB-Kabel anschließen.
 + Links unten bei *Geräte* den CyberPi auswählen und auf *Verbinden* klicken.
 + Oben auf *Hochladen* stellen (Upload-Modus). Dann läuft dein Programm auch ohne Kabel.
 + Blöcke zusammenstecken, auf *Hochladen* klicken, fertig!
+]
 
 #bild("00-mblock.png", beschreibung: "Screenshot: mBlock mit verbundenem CyberPi, Upload-Modus eingeschaltet, Block-Palette sichtbar", hoehe: 6.5cm)
 
@@ -48,6 +52,7 @@ Programmiert wird mit *mBlock*, einem Programm für den Computer, das wie Scratc
 
 == So funktioniert dieses Buch
 
+#block(breakable: false)[
 Die Projekte werden von vorne nach hinten schwieriger. Es gibt drei Stufen:
 
 #for (key, s) in stufen {
@@ -60,7 +65,9 @@ Die Projekte werden von vorne nach hinten schwieriger. Es gibt drei Stufen:
     ).at(key),
   ))
 }
+]
 
+#block(breakable: false)[
 In jedem Projekt findest du diese Kästen:
 
 #grid(columns: (1fr, 1fr), gutter: 10pt,
@@ -69,6 +76,7 @@ In jedem Projekt findest du diese Kästen:
   kasten(art: "profi", titel: "Python-Ecke")[Was in Python anders ist als in Scratch.],
   kasten(art: "achtung", titel: "Wenn es nicht klappt")[Die häufigsten Fehler und wie du sie findest.],
 )
+]
 
 == Zu zweit programmieren
 

@@ -22,7 +22,7 @@
     #pille(farben.gold.darken(10%))[SCRATCH · PYTHON · LEGO]
     #v(16mm)
     #stack(spacing: -7pt,
-      sblock(rgb("#FFBF00"), hut: true, text(font: "Fredoka", weight: 600, size: 16pt, fill: farben.tinte)[Bauen. Programmieren. Erfinden.]),
+      sblock(rgb("#FFBF00"), hut: true, text(font: "Fredoka", weight: 600, size: 16pt, fill: farben.tinte)[Bauen. Programmieren. Spielen.]),
       sblock(rgb("#FF8C1A"), text(font: "Fredoka", weight: 700, size: 56pt)[Die Erfinder-]),
       box(inset: (left: 22pt), sblock(rgb("#9966FF"), text(font: "Fredoka", weight: 700, size: 56pt)[Werkstatt!])),
       box(inset: (left: 22pt), sblock(rgb("#59C059"), text(font: "Fredoka", weight: 700, size: 20pt)[10 CyberPi-Projekte von leicht bis schwer])),

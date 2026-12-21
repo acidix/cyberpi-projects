@@ -72,7 +72,6 @@
   „wiederhole fortlaufend“ heißt in Python `while True:`. Das bedeutet „solange *wahr* ist“, und wahr ist immer wahr, also läuft die Schleife für immer. Die Joystick-Richtungen heißen auf Englisch: `"up"`, `"down"`, `"left"`, `"right"`.
 ]
 
-#pagebreak(weak: true)
 == Das ganze Programm
 
 #code-ganz(k, "stimmung")

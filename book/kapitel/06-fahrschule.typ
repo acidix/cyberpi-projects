@@ -68,7 +68,6 @@
   - *Am nächsten Tag fährt es anders:* Ist der Akku voll? Mit leerem Akku sind die Motoren langsamer.
 ]
 
-#pagebreak(weak: true)
 == Das ganze Programm
 
 #code-ganz(k, "fahrschule")

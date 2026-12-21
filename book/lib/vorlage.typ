@@ -120,7 +120,7 @@
   teile: (), bild-datei: none, bild-text: "", intro,
 ) = {
   let s = stufen.at(stufe)
-  pagebreak(weak: true, to: "odd")
+  pagebreak(weak: true)
   // Color band with number and title
   block(width: 100%, fill: s.farbe, radius: 10pt, inset: 16pt)[
     #grid(columns: (auto, 1fr), gutter: 14pt, align: horizon,
@@ -158,31 +158,33 @@
   let svg = "/build/scratch/" + kapitel + "/" + name + ".svg"
   let py = read("/build/code/" + kapitel + "/" + name + ".py")
   let kopf(t, farbe) = text(font: "Fredoka", weight: 700, size: 10pt, fill: farbe, t)
-  block(breakable: false, width: 100%)[
-    #if titel != none {
+  let kopfzeile = {
+    if titel != none {
       grid(columns: (auto, 1fr), gutter: 8pt, align: horizon,
         if nummer != none { circle(radius: 11pt, fill: farben.gold, align(center + horizon, text(font: "Fredoka", weight: 700, str(nummer)))) },
         text(font: "Fredoka", weight: 700, size: 15pt, titel))
     }
-    #body
-    // Side by side when both fit into half the width, otherwise Scratch on top of Python.
-    #layout(groesse => {
-      let halb = (groesse.width - 10pt) / 2 - 16pt
-      let scratch-breit = measure(image(svg)).width * 0.72
-      let py-breit = calc.max(..py.split("\n").map(z => z.len()))
-      let scratch-box = block(width: 100%, inset: 8pt, radius: 6pt, stroke: 0.8pt + farben.hell.darken(10%))[
-        #kopf("Scratch", rgb("#FF8C1A")) \ #v(2pt) #passend(svg)
-      ]
-      let py-box = block(width: 100%, inset: 8pt, radius: 6pt, fill: farben.code-bg)[
-        #kopf("Python", rgb("#3572A5")) \ #v(2pt) #raw(py, lang: "python", block: true)
-      ]
-      if scratch-breit > halb or py-breit > 46 {
-        stack(spacing: 8pt, scratch-box, py-box)
-      } else {
-        grid(columns: (1fr, 1fr), gutter: 10pt, scratch-box, py-box)
-      }
-    })
+    body
+  }
+  let scratch-box = block(width: 100%, inset: 8pt, radius: 6pt, stroke: 0.8pt + farben.hell.darken(10%), breakable: false)[
+    #kopf("Scratch", rgb("#FF8C1A")) \ #v(2pt) #passend(svg)
   ]
+  let py-box = block(width: 100%, inset: 8pt, radius: 6pt, fill: farben.code-bg, breakable: false)[
+    #kopf("Python", rgb("#3572A5")) \ #v(2pt) #raw(py, lang: "python", block: true)
+  ]
+  // Text width of the page (A4 minus margins); side by side only if both fit into one half.
+  let halb = (210mm - 24mm - 18mm - 10pt) / 2 - 16pt
+  context {
+  let gestapelt = measure(image(svg)).width * 0.72 > halb or calc.max(..py.split("\n").map(z => z.len())) > 46
+  if gestapelt {
+    // Heading, text and Scratch stay together; Python may move to the next page.
+    block(breakable: false, width: 100%, kopfzeile + scratch-box)
+    v(-2pt)
+    py-box
+  } else {
+    block(breakable: false, width: 100%, kopfzeile + grid(columns: (1fr, 1fr), gutter: 10pt, scratch-box, py-box))
+  }
+  }
   v(8pt)
 }
 
@@ -239,7 +241,7 @@
 // ---------- Special chapters (intro, experts, appendix) ----------
 // teil: "vorne" (listed before the projects) or "hinten" (after them)
 #let sonderkapitel(titel: "", untertitel: "", teil: "vorne", farbe: farben.tinte) = {
-  pagebreak(weak: true, to: "odd")
+  pagebreak(weak: true)
   block(width: 100%, fill: farbe, radius: 10pt, inset: 16pt)[
     #metadata((titel: titel, untertitel: untertitel, teil: teil, farbe: farbe)) <sonder>
     #{ set text(fill: white, size: 26pt); heading(level: 1, outlined: true, titel) }

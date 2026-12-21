@@ -57,7 +57,6 @@
   `round(abstand)` rundet die Zahl, damit auf dem Display „23 cm“ steht und nicht „23.4871 cm“.
 ]
 
-#pagebreak(weak: true)
 == Das ganze Programm
 
 #code-ganz(k, "abstand")

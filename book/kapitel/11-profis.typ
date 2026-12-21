@@ -54,7 +54,7 @@ Im Robo-Elfmeter musstest du das Auto genau vor den Ball stellen. Der *Torjäger
 ]
 
 #kasten(art: "probier")[
-  Klappt es nicht beim ersten Mal? Kleine Bälle sind für Ultraschall schwer zu sehen. Nimm einen größeren Ball und baue den Sensor tiefer.
+  Klappt es nicht beim ersten Mal? Kleine Bälle sind für Ultraschall schwer zu sehen. Nimm einen größeren Ball, und probiere, bei welchem Abstand das Auto anhalten muss (statt 12 cm vielleicht 10 oder 15).
 ]
 
 == Mission 3: Der P-Regler

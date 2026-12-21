@@ -50,7 +50,6 @@
   Jetzt wird richtig gewürfelt: Die Zahl kommt in die Variable `Wurf` und bleibt auf dem Display stehen. *Falls* es eine 6 ist: Regenbogen und Jubelton!
 ]
 
-#pagebreak(weak: true)
 == Das ganze Programm
 
 #code-ganz(k, "wuerfel")

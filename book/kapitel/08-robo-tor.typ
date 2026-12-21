@@ -65,7 +65,6 @@
   Der CyberPi muss gleichzeitig auf den Ball achten *und* den Torwart bewegen. Der Trick: In jeder Runde der Schleife schaut er *kurz* nach dem Ball und *kurz* nach der Stoppuhr. Weil die Schleife so schnell läuft, sieht es aus, als passiere beides gleichzeitig.
 ]
 
-#pagebreak(weak: true)
 == Das ganze Programm
 
 #code-ganz(k, "robotor")

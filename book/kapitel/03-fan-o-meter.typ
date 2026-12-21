@@ -57,7 +57,6 @@
   Gelb ist übrigens Rot plus Grün: `255, 200, 0`. Mische mal eigene Farben!
 ]
 
-#pagebreak(weak: true)
 == Das ganze Programm
 
 #code-ganz(k, "fanometer")

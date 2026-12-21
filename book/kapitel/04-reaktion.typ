@@ -58,7 +58,6 @@
   Eine lange Bedingung darf in Python über mehrere Zeilen gehen, wenn sie in Klammern steht.
 ]
 
-#pagebreak(weak: true)
 == Das ganze Programm
 
 #code-ganz(k, "reaktion")

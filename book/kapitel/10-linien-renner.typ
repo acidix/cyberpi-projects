@@ -89,7 +89,6 @@ So tief hängt der Sensor: nur gut einen Zentimeter über dem Boden. Näher dran
   Das verschachtelte „wenn … sonst wenn …“ schreibt sich in Python mit `elif` viel kürzer. Und alles hinter einem `#` ist ein *Kommentar*: Der CyberPi ignoriert es, aber Menschen verstehen das Programm dadurch besser.
 ]
 
-#pagebreak(weak: true)
 == Das ganze Programm
 
 #code-ganz(k, "linienrenner")

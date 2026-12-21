@@ -26,6 +26,7 @@ Wenn etwas nicht klappt, gehen Profis so vor:
   [Servo zittert], [Arm leichter bauen, Akku laden.],
 )
 
+#block(breakable: false)[
 == Alle Teile
 
 #table(
@@ -42,6 +43,7 @@ Wenn etwas nicht klappt, gehen Profis so vor:
   [Softball (5–7 cm)], [1], [8, 9],
   [Schwarzes Isolierband, weiße Pappe], [], [10],
 )
+]
 
 == Für Mama und Papa
 

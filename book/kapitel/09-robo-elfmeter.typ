@@ -59,7 +59,6 @@
   Warum Zehntel? Computer rechnen mit Kommazahlen manchmal komisch: 0.1 + 0.2 ergibt in Python `0.30000000000000004`! Mit ganzen Zahlen passiert das nicht. Erst ganz am Ende teilen wir durch 10.
 ]
 
-#pagebreak(weak: true)
 == Das ganze Programm
 
 #code-ganz(k, "roboelfmeter")

@@ -77,7 +77,6 @@ Links siehst du immer das Scratch-Programm, rechts dasselbe in *Python*. Baue zu
   Nach fünf Schüssen zeigt der CyberPi an, wie viele Tore du geschafft hast.
 ]
 
-#pagebreak(weak: true)
 == Das ganze Programm
 
 Die Schritte 2 bis 4 stehen in einer *Schleife*: „wiederhole 5“ (in Python: `for schuss in range(5)`). So bekommst du fünf Schüsse, ohne alles fünfmal hinzuschreiben.

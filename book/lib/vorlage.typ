@@ -53,6 +53,8 @@
   show heading.where(level: 2): it => block(sticky: true, above: 1.4em, below: 0.8em,
     text(size: 17pt, fill: farben.tinte, it.body))
   show heading.where(level: 3): it => text(size: 13pt, it.body)
+  // Tables in this book are short: never split them across pages.
+  show table: it => block(breakable: false, it)
   show raw: set text(font: "JetBrains Mono", size: 8.8pt, ligatures: false, features: (calt: 0))
   show raw.where(block: true): set text(size: 7.8pt)
   show raw.where(block: true): set par(leading: 0.55em)

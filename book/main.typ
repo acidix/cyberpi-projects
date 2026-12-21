@@ -19,13 +19,13 @@
   // Colour stripes at the top, one per level
   #grid(columns: (1fr, 1fr, 1fr), rect(width: 100%, height: 7mm, fill: farben.rasen), rect(width: 100%, height: 7mm, fill: farben.himmel), rect(width: 100%, height: 7mm, fill: farben.leipzig))
   #pad(x: 18mm, top: 16mm)[
-    #pille(farben.gold.darken(10%))[10 PROJEKTE · SCRATCH · PYTHON · LEGO]
+    #pille(farben.gold.darken(10%))[SCRATCH · PYTHON · LEGO]
     #v(16mm)
     #stack(spacing: -7pt,
-      sblock(rgb("#FFBF00"), hut: true, text(font: "Fredoka", weight: 600, size: 16pt, fill: farben.tinte)[wenn Buch aufgeschlagen wird]),
+      sblock(rgb("#FFBF00"), hut: true, text(font: "Fredoka", weight: 600, size: 16pt, fill: farben.tinte)[Bauen. Programmieren. Erfinden.]),
       sblock(rgb("#FF8C1A"), text(font: "Fredoka", weight: 700, size: 56pt)[Die Erfinder-]),
       box(inset: (left: 22pt), sblock(rgb("#9966FF"), text(font: "Fredoka", weight: 700, size: 56pt)[Werkstatt!])),
-      box(inset: (left: 22pt), sblock(rgb("#59C059"), text(font: "Fredoka", weight: 700, size: 20pt)[baue (10) CyberPi-Projekte])),
+      box(inset: (left: 22pt), sblock(rgb("#59C059"), text(font: "Fredoka", weight: 700, size: 20pt)[10 CyberPi-Projekte von leicht bis schwer])),
     )
   ]
   #v(1fr)

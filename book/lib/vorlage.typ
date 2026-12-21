@@ -190,7 +190,7 @@
 
 // Whole program. Side by side if it fits; stacked (Scratch on top, Python below)
 // when the Python code has long lines or many lines.
-#let code-ganz(kapitel, datei, skala: 0.55, gestapelt: auto) = {
+#let code-ganz(kapitel, datei, skala: 0.55, gestapelt: auto, intro: none) = {
   let svg = "/build/scratch/" + kapitel + "/" + datei + ".svg"
   let py = read("/build/code/" + kapitel + "/" + datei + ".py")
   let zeilen = py.split("\n")
@@ -198,18 +198,22 @@
   let stapeln = if gestapelt == auto { breit > 46 or zeilen.len() > 42 } else { gestapelt }
   let kopf(t, farbe) = text(font: "Fredoka", weight: 700, size: 10pt, fill: farbe, t)
   if stapeln {
-    block(width: 100%, inset: 8pt, radius: 6pt, stroke: 0.8pt + farben.hell.darken(10%), breakable: false)[
-      #kopf("Scratch", rgb("#FF8C1A")) \ #passend(svg, skala: 0.62)
+    block(breakable: false, width: 100%)[
+      #if intro != none { intro }
+      #block(width: 100%, inset: 8pt, radius: 6pt, stroke: 0.8pt + farben.hell.darken(10%))[
+        #kopf("Scratch", rgb("#FF8C1A")) \ #passend(svg, skala: 0.62)
+      ]
     ]
-    block(width: 100%, inset: 8pt, radius: 6pt, fill: farben.code-bg)[
+    block(width: 100%, inset: 8pt, radius: 6pt, fill: farben.code-bg, breakable: false)[
       #kopf("Python", rgb("#3572A5")) \ #v(2pt) #raw(py, lang: "python", block: true)
     ]
   } else {
+    if intro != none { block(sticky: true, intro) }
     grid(columns: (0.85fr, 1.15fr), gutter: 10pt,
       block(width: 100%, inset: 8pt, radius: 6pt, stroke: 0.8pt + farben.hell.darken(10%))[
         #kopf("Scratch", rgb("#FF8C1A")) \ #passend(svg, skala: skala)
       ],
-      block(width: 100%, inset: 8pt, radius: 6pt, fill: farben.code-bg)[
+      block(width: 100%, inset: 8pt, radius: 6pt, fill: farben.code-bg, breakable: false)[
         #kopf("Python", rgb("#3572A5")) \ #v(2pt) #raw(py, lang: "python", block: true)
       ],
     )

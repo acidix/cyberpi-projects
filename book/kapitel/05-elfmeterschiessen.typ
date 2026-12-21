@@ -81,9 +81,7 @@ Links siehst du immer das Scratch-Programm, rechts dasselbe in *Python*. Baue zu
 
 == Das ganze Programm
 
-Die Schritte 2 bis 4 stehen in einer *Schleife*: „wiederhole 5“ (in Python: `for schuss in range(5)`). So bekommst du fünf Schüsse, ohne alles fünfmal hinzuschreiben.
-
-#code-ganz(k, "elfmeter")
+#code-ganz(k, "elfmeter", intro: [Die Schritte 2 bis 4 stehen in einer *Schleife*: „wiederhole 5“ (in Python: `for schuss in range(5)`). So bekommst du fünf Schüsse, ohne alles fünfmal hinzuschreiben.])
 
 #kasten(art: "achtung", titel: "Wenn es nicht klappt")[
   - *Der CyberPi reagiert nicht:* Hast du das Programm *hochgeladen* (Upload-Modus) und ist der Pocket Shield eingeschaltet?

@@ -42,6 +42,7 @@
   `<A oder B>` ist wahr, wenn *mindestens eins* davon stimmt. Es reicht also, wenn die Zeit um ist *oder* Taste A *oder* Taste B gedrückt wurde.
 ]
 
+
 #code-paar(k, "reaktion", teil: "auswertung", nummer: 3, titel: "Foul oder fair?")[
   Ist die Stoppuhr noch *unter* der Wartezeit? Dann hat jemand zu früh gedrückt: Foul! Der andere bekommt den Punkt.
 
@@ -52,15 +53,16 @@
   Die große Schleife läuft so lange, bis einer 5 Punkte hat. Danach wird der Sieger gefeiert.
 ]
 
+
+== Das ganze Programm
+
+#code-ganz(k, "reaktion")
+
 #kasten(art: "profi", titel: "Python-Ecke")[
   „wiederhole bis …“ gibt es in Python nicht. Stattdessen schreibt man `while not …`, also „solange *nicht* …“. Das bedeutet dasselbe.
 
   Eine lange Bedingung darf in Python über mehrere Zeilen gehen, wenn sie in Klammern steht.
 ]
-
-== Das ganze Programm
-
-#code-ganz(k, "reaktion")
 
 #kasten(art: "achtung", titel: "Wenn es nicht klappt")[
   - *Es zählt immer der Falsche:* Wer ist Spieler A, wer B? Klebt euch kleine Zettel an die Tasten.

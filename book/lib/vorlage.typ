@@ -47,6 +47,9 @@
     },
   )
   show heading: set text(font: "Fredoka", weight: 700)
+  // Level 1 only appears inside the coloured header bands: no extra spacing, tight lines.
+  show heading.where(level: 1): it => block(above: 0pt, below: 0pt,
+    { set par(leading: 0.3em); text(size: 28pt, fill: white, it.body) })
   show heading.where(level: 2): it => block(sticky: true, above: 1.4em, below: 0.8em,
     text(size: 17pt, fill: farben.tinte, it.body))
   show heading.where(level: 3): it => text(size: 13pt, it.body)
@@ -122,16 +125,15 @@
   let s = stufen.at(stufe)
   pagebreak(weak: true)
   // Color band with number and title
-  block(width: 100%, fill: s.farbe, radius: 10pt, inset: 16pt)[
-    #grid(columns: (auto, 1fr), gutter: 14pt, align: horizon,
+  block(width: 100%, fill: s.farbe, radius: 10pt, inset: (x: 18pt, y: 16pt))[
+    #grid(columns: (auto, 1fr), gutter: 16pt, align: horizon,
       circle(radius: 26pt, fill: white, stroke: 3pt + farben.tinte,
         align(center + horizon, text(font: "Fredoka", weight: 700, size: 26pt, fill: farben.tinte, str(nr)))),
-      [
-        #text(fill: white, font: "Fredoka", weight: 600, size: 10pt, upper("Projekt " + str(nr) + " · " + s.name))\
-        #metadata((nr: nr, titel: titel, untertitel: untertitel, stufe: stufe)) <projekt>
-        #{ set text(fill: white, size: 26pt); heading(level: 1, outlined: true, titel) }
-        #text(fill: white, size: 12pt, weight: 700, untertitel)
-      ],
+      stack(spacing: 7pt,
+        text(fill: white, font: "Fredoka", weight: 600, size: 10pt, tracking: 0.5pt, upper("Projekt " + str(nr) + " · " + s.name)),
+        [#metadata((nr: nr, titel: titel, untertitel: untertitel, stufe: stufe)) <projekt>#heading(level: 1, outlined: true, titel)],
+        text(fill: white, size: 12pt, weight: 700, untertitel),
+      ),
     )
   ]
   v(8pt)
@@ -247,9 +249,10 @@
 #let sonderkapitel(titel: "", untertitel: "", teil: "vorne", farbe: farben.tinte) = {
   pagebreak(weak: true)
   block(width: 100%, fill: farbe, radius: 10pt, inset: 16pt)[
-    #metadata((titel: titel, untertitel: untertitel, teil: teil, farbe: farbe)) <sonder>
-    #{ set text(fill: white, size: 26pt); heading(level: 1, outlined: true, titel) }
-    #text(fill: white, size: 12pt, weight: 700, untertitel)
+    #stack(spacing: 7pt,
+      [#metadata((titel: titel, untertitel: untertitel, teil: teil, farbe: farbe)) <sonder>#heading(level: 1, outlined: true, titel)],
+      text(fill: white, size: 12pt, weight: 700, untertitel),
+    )
   ]
   v(8pt)
 }
